@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carla &amp; Julien — 25 Septembre 2027 · Maó, Menorca</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts : Calligraphie anglaise + Serif classique + Sans-serif épurée -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FDFBF8',
+              100: '#FAF7F2',
+              200: '#F4EDE3',
+              300: '#EAE0D2',
+            },
+            burgundy: {
+              DEFAULT: '#6B1D24',
+              dark: '#4A0E17',
+              light: '#8C2D36',
+              muted: 'rgba(107, 29, 36, 0.12)',
+            },
+            sage: {
+              DEFAULT: '#6E7D63',
+              light: '#EBF0E8',
+              dark: '#4F5C46',
+            },
+            taupe: {
+              DEFAULT: '#9E8A78',
+              light: '#C8B9AB',
+            }
+          },
+          fontFamily: {
+            script: ['"Pinyon Script"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Texture papier coton fin inspirée des faire-part */
+    body {
+      background-color: #FAF7F2;
+      color: #2E2421;
+      background-image:
+        radial-gradient(rgba(107, 29, 36, 0.03) 1px, transparent 0),
+        radial-gradient(rgba(158, 138, 120, 0.04) 1px, transparent 0);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+      overflow-x: hidden;
+    }
+
+    /* Double filet élégant style papeterie */
+    .stationery-frame {
+      position: relative;
+      box-shadow: 0 20px 50px -15px rgba(74, 14, 23, 0.18);
+    }
+    .stationery-frame::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(107, 29, 36, 0.35);
+      pointer-events: none;
+      border-radius: inherit;
+    }
+
+    /* Style bande Photomaton vintage */
+    .photobooth-strip {
+      background: #FDFBF8;
+      padding: 14px 14px 26px 14px;
+      border: 1px solid #E5DDD0;
+      box-shadow: 0 12px 28px -8px rgba(46, 36, 33, 0.14);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .photobooth-strip:hover {
+      transform: translateY(-6px) rotate(0deg) !important;
+      box-shadow: 0 20px 38px -10px rgba(74, 14, 23, 0.22);
+    }
+
+    /* Animation douce au défilement */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scrollbar discrète */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 4px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C8B9AB;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #6B1D24;
+    }
+
+    /* Masquer la barre de défilement horizontale sur le menu mobile tout en gardant le défilement fluide */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-serif antialiased selection:bg-burgundy selection:text-cream-100">
+
+  <!-- ===================================================================== -->
+  <!-- EN-TÊTE FIXE SUR UNE SEULE LIGNE (NAVIGATION FLUIDE + SÉLECTEUR FR/ES)-->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-cream-100/95 backdrop-blur-md border-b border-burgundy/15 shadow-sm">
+    <div class="max-w-7xl mx-auto px-2 sm:px-4 lg:px-6 h-12 sm:h-14 flex items-center justify-between gap-1.5 sm:gap-3 flex-nowrap">
+      
+      <!-- Signature couple -->
+      <a href="#accueil" class="font-script text-lg sm:text-2xl lg:text-3xl text-burgundy shrink-0 leading-none">
+        Carla &amp; Julien
+      </a>
+
+      <!-- Menu horizontal unique sur une seule ligne -->
+      <nav aria-label="Navigation principale" class="flex items-center justify-center gap-1.5 sm:gap-3 md:gap-4 lg:gap-6 font-sans text-[8px] sm:text-[9.5px] md:text-[10.5px] lg:text-xs uppercase tracking-[0.04em] sm:tracking-[0.1em] lg:tracking-[0.15em] text-stone-700 overflow-x-auto no-scrollbar py-1">
+        <a href="#programme" data-i18n="nav_program" class="hover:text-burgundy transition-colors whitespace-nowrap">Programme</a>
+        <a href="#venir" data-i18n="nav_travel" class="hover:text-burgundy transition-colors whitespace-nowrap">Comment venir</a>
+        <a href="#hotels" data-i18n="nav_hotels" class="hover:text-burgundy transition-colors whitespace-nowrap">Hôtels</a>
+        <a href="#rsvp" data-i18n="nav_rsvp" class="hover:text-burgundy transition-colors whitespace-nowrap">RSVP</a>
+        <a href="#liste" data-i18n="nav_registry" class="hover:text-burgundy transition-colors whitespace-nowrap">Liste</a>
+        <a href="#decouvrir" data-i18n="nav_discover" class="hover:text-burgundy transition-colors whitespace-nowrap">Minorque</a>
+        <a href="#photomaton" data-i18n="nav_photobooth" class="hover:text-burgundy transition-colors whitespace-nowrap">Photomaton</a>
+      </nav>
+
+      <!-- Sélecteur de langue FR / ES toujours visible à droite -->
+      <div class="flex items-center gap-0.5 bg-cream-200/80 p-0.5 rounded-full border border-burgundy/20 font-sans text-[8px] sm:text-[9.5px] md:text-[11px] font-medium shrink-0">
+        <button id="btn-lang-fr" onclick="setLanguage('fr')" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all bg-burgundy text-cream-100">FR</button>
+        <button id="btn-lang-es" onclick="setLanguage('es')" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all text-burgundy hover:bg-burgundy/10">ES</button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 1. PRÉSENTATION (HERO PLEIN ÉCRAN + PHOTO FIXE TAMISÉE + ENCADRÉ)     -->
+  <!-- Fichier attendu : images/presentation.jpg                             -->
+  <!-- ===================================================================== -->
+  <section id="accueil" class="relative min-h-screen flex items-center justify-center pt-20 md:pt-24 pb-12 px-4 sm:px-6 overflow-hidden">
+    <!-- Image d'arrière-plan méditerranéenne tamisée -->
+    <div class="absolute inset-0 z-0 bg-stone-900">
+      <img
+        src="images/presentation.jpg"
+        onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/EAE0D2/6B1D24?text=images%2Fpresentation.jpg';"
+        alt="Maó, Menorca"
+        class="w-full h-full object-cover object-center brightness-[0.58] contrast-[0.95] transition-all duration-700"
+      />
+      <!-- Voile feutré profond pour tamiser l'image et sublimer le faire-part -->
+      <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(30, 14, 16, 0.56) 0%, rgba(30, 14, 16, 0.48) 50%, rgba(30, 14, 16, 0.62) 100%);"></div>
+    </div>
+
+    <!-- Encadré central chic style faire-part (sans sceau CJ ni compte à rebours) -->
+    <div class="relative z-10 w-full max-w-xl mx-auto">
+      <div class="stationery-frame bg-cream-100/95 backdrop-blur-md rounded-2xl px-7 py-12 sm:px-14 sm:py-16 text-center border border-burgundy/25">
+        
+        <!-- Petit ornement floral arum bordeaux délicat -->
+        <div class="flex justify-center mb-4">
+          <svg class="w-10 h-12 text-burgundy" viewBox="0 0 60 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M30 68C30 52 29 38 30 26" stroke="#6E7D63" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M30 33C20 31 15 20 22 10C26 4 33 3 38 8C44 14 40 27 30 33Z" fill="#6B1D24" fill-opacity="0.9"/>
+            <path d="M29 24C29 18 30 14 31 12" stroke="#F4EDE3" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M22 10C25 14 31 15 38 8" stroke="#4A0E17" stroke-width="0.9" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <p data-i18n="hero_families" class="font-sans text-[11px] uppercase tracking-[0.25em] text-sage-dark font-medium mb-2">
+          Avec leurs familles
+        </p>
+
+        <h1 class="font-script text-4xl sm:text-5xl md:text-6xl text-burgundy leading-none my-4 drop-shadow-sm whitespace-nowrap">
+          Carla &amp; Julien
+        </h1>
+
+        <p data-i18n="hero_subtitle" class="font-serif italic text-lg sm:text-xl text-burgundy/90 tracking-wide mt-3 mb-2">
+          Ont le plaisir de vous convier à leur mariage
+        </p>
+
+        <div class="w-24 h-px bg-burgundy/35 mx-auto my-6"></div>
+
+        <p data-i18n="hero_date" class="font-serif text-2xl sm:text-3xl text-stone-800 tracking-wide font-medium">
+          25 septembre 2027
+        </p>
+
+        <p class="font-sans text-xs sm:text-sm uppercase tracking-[0.28em] text-burgundy font-medium mt-3">
+          Maó, Menorca
+        </p>
+
+        <div class="mt-8">
+          <a href="#rsvp" data-i18n="hero_cta" class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-burgundy text-cream-100 font-sans text-xs uppercase tracking-[0.2em] hover:bg-burgundy-dark transition-all shadow-md">
+            Confirmer ma présence
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 2. LE PROGRAMME (3 JOURNÉES AVEC PHOTOS FIXES + INFO NAVETTES)        -->
+  <!-- ===================================================================== -->
+  <section id="programme" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14 fade-up">
+      <span data-i18n="prog_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Trois jours à Minorque</span>
+      <h2 data-i18n="prog_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Le Programme</h2>
+      <p data-i18n="prog_intro" class="font-serif italic text-lg sm:text-xl text-stone-700">
+        Nous avons hâte de célébrer ce week-end entourés de ceux que nous aimons, entre mer, pierre dorée et douceur méditerranéenne.
+      </p>
+    </div>
+
+    <!-- Cartes chronologiques des 3 jours -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      
+      <!-- VENDREDI -->
+      <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-7 sm:p-8 shadow-sm flex flex-col justify-between fade-up">
+        <div>
+          <!-- Photo fixe Vendredi : images/vendredi.jpg -->
+          <div class="mb-5 aspect-[16/10] rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60">
+            <img
+              src="images/vendredi.jpg"
+              onerror="this.onerror=null; this.src='https://placehold.co/800x500/F4EDE3/6B1D24?text=images%2Fvendredi.jpg';"
+              alt="Apéro de bienvenue - Port de Maó"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sage-light text-sage-dark font-sans text-xs uppercase tracking-widest font-medium mb-4">
+            <i data-lucide="sun" class="w-3.5 h-3.5"></i>
+            <span data-i18n="fri_day">Vendredi 24 Septembre</span>
+          </div>
+          <h3 data-i18n="fri_title" class="font-serif text-3xl text-burgundy font-semibold mb-2">Apéro de bienvenue</h3>
+          <p class="font-sans text-sm font-semibold text-stone-800 tracking-wider mb-4">19h00 – 23h00</p>
+          <p data-i18n="fri_desc" class="font-serif text-lg text-stone-700 leading-relaxed mb-4">
+            Pour lancer les festivités les pieds presque dans l'eau, retrouvons-nous autour d'un verre et de tapas dans un chiringuito sur le port de Maó.
+          </p>
+          <div class="pt-3 border-t border-burgundy/10">
+            <div class="flex items-start gap-2.5 text-sm font-sans text-stone-600 mb-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-burgundy shrink-0 mt-0.5"></i>
+              <span data-i18n="fri_loc">Port de Maó — Lieu exact à déterminer (communiqué prochainement)</span>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Port+de+Mao+Menorca" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-sans uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium underline underline-offset-4">
+              <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+              <span data-i18n="open_maps">Voir sur Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SAMEDI (Cérémonie + Réception La Mola) -->
+      <div class="bg-cream-50 border-2 border-burgundy/35 rounded-2xl p-7 sm:p-8 shadow-md flex flex-col justify-between relative fade-up">
+        <div class="absolute -top-3.5 right-6 bg-burgundy text-cream-100 font-sans text-[10px] uppercase tracking-[0.22em] px-3.5 py-1 rounded-full">
+          <span data-i18n="sat_badge">Le Grand Jour</span>
+        </div>
+
+        <div>
+          <!-- Photo fixe Samedi Cérémonie : images/samedi-ceremonie.jpg -->
+          <div class="mb-5 aspect-[16/10] rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60">
+            <img
+              src="images/samedi-ceremonie.jpg"
+              onerror="this.onerror=null; this.src='https://placehold.co/800x500/F4EDE3/6B1D24?text=images%2Fsamedi-ceremonie.jpg';"
+              alt="Església del Carme - Maó"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-burgundy/10 text-burgundy font-sans text-xs uppercase tracking-widest font-medium mb-4">
+            <i data-lucide="heart" class="w-3.5 h-3.5"></i>
+            <span data-i18n="sat_day">Samedi 25 Septembre</span>
+          </div>
+
+          <!-- Cérémonie religieuse -->
+          <div class="mb-6 pb-6 border-b border-burgundy/15">
+            <h3 data-i18n="sat_ceremony_title" class="font-serif text-2xl sm:text-3xl text-burgundy font-semibold mb-2 whitespace-nowrap">Cérémonie religieuse</h3>
+            <p class="font-sans text-sm font-semibold text-stone-800 tracking-wider mb-3">16h00</p>
+            <p class="font-serif text-lg font-medium text-stone-900">Església del Carme</p>
+            <p class="font-sans text-xs text-stone-600 mt-1 mb-3">Plaça del Carme, 07701 Maó, Illes Balears</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Esglesia+del+Carme+Placa+del+Carme+07701+Mao+Menorca" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-sans uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium underline underline-offset-4">
+              <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+              <span data-i18n="open_maps">Voir sur Google Maps</span>
+            </a>
+          </div>
+
+          <!-- Réception La Mola -->
+          <div>
+            <h3 data-i18n="sat_reception_title" class="font-serif text-2xl sm:text-3xl text-burgundy font-semibold mb-2">Réception &amp; Soirée</h3>
+            <p data-i18n="sat_reception_time" class="font-sans text-sm font-semibold text-stone-800 tracking-wider mb-4">Début des festivités à 18h</p>
+            <p class="font-serif text-lg font-medium text-stone-900">Fortalesa de la Mola</p>
+            <p class="font-sans text-xs text-stone-600 mt-1 mb-3">Carretera de la Mola, s/n, 07701 Maó, Illes Balears</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Fortalesa+de+la+Mola+Carretera+de+la+Mola+07701+Mao+Menorca" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-sans uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium underline underline-offset-4 mb-4">
+              <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+              <span data-i18n="open_maps">Voir sur Google Maps</span>
+            </a>
+
+            <!-- Photo fixe Samedi Réception & Soirée : images/samedi-reception.jpg -->
+            <div class="mb-4 aspect-[16/10] rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60">
+              <img
+                src="images/samedi-reception.jpg"
+                onerror="this.onerror=null; this.src='https://placehold.co/800x500/F4EDE3/6B1D24?text=images%2Fsamedi-reception.jpg';"
+                alt="Fortalesa de la Mola - Réception & Soirée"
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- Encadré éditorial chic style papeterie (Déroulé de la soirée) -->
+            <div class="bg-cream-100/95 rounded-2xl p-4 sm:p-5 border border-burgundy/20 shadow-inner">
+              <div class="text-center pb-3 mb-3.5 border-b border-burgundy/15">
+                <p data-i18n="sat_plan_title" class="font-script text-2xl sm:text-3xl text-burgundy leading-none">Déroulé de la soirée</p>
+              </div>
+
+              <div class="divide-y divide-burgundy/10">
+                <!-- 18h00 Cocktail -->
+                <div class="py-2.5 first:pt-0 grid grid-cols-[88px_1fr] items-center gap-3">
+                  <span class="font-serif italic text-lg sm:text-xl font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25">18h00</span>
+                  <div>
+                    <p data-i18n="sat_cocktail" class="font-serif text-lg font-medium text-stone-900 leading-tight">Cocktail face à la mer</p>
+                    <p data-i18n="sat_cocktail_sub" class="font-sans text-[10px] uppercase tracking-widest text-sage-dark mt-0.5">Terrasses de La Mola</p>
+                  </div>
+                </div>
+
+                <!-- 20h00 Dîner -->
+                <div class="py-2.5 grid grid-cols-[88px_1fr] items-center gap-3">
+                  <span class="font-serif italic text-lg sm:text-xl font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25">20h00</span>
+                  <div>
+                    <p data-i18n="sat_dinner" class="font-serif text-lg font-medium text-stone-900 leading-tight">Dîner sous les étoiles</p>
+                    <p data-i18n="sat_dinner_sub" class="font-sans text-[10px] uppercase tracking-widest text-sage-dark mt-0.5">Cour d’honneur</p>
+                  </div>
+                </div>
+
+                <!-- 22h00 - 04h00 Soirée -->
+                <div class="py-2.5 last:pb-0 grid grid-cols-[88px_1fr] items-center gap-3">
+                  <span class="font-serif italic text-base sm:text-lg font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25 whitespace-nowrap">22h – 04h</span>
+                  <div>
+                    <p data-i18n="sat_party" class="font-serif text-lg font-medium text-stone-900 leading-tight">Soirée dansante</p>
+                    <p data-i18n="sat_party_sub" class="font-sans text-[10px] uppercase tracking-widest text-sage-dark mt-0.5">Musique &amp; festivités</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- DIMANCHE -->
+      <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-7 sm:p-8 shadow-sm flex flex-col justify-between fade-up">
+        <div>
+          <!-- Photo fixe Dimanche Brunch : images/dimanche-brunch.jpg -->
+          <div class="mb-5 aspect-[16/10] rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60">
+            <img
+              src="images/dimanche-brunch.jpg"
+              onerror="this.onerror=null; this.src='https://placehold.co/800x500/F4EDE3/6B1D24?text=images%2Fdimanche-brunch.jpg';"
+              alt="Brunch du lendemain - Casa Son Tranquil"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sage-light text-sage-dark font-sans text-xs uppercase tracking-widest font-medium mb-4">
+            <i data-lucide="coffee" class="w-3.5 h-3.5"></i>
+            <span data-i18n="sun_day">Dimanche 26 Septembre</span>
+          </div>
+          <h3 data-i18n="sun_title" class="font-serif text-3xl text-burgundy font-semibold mb-2">Brunch du lendemain</h3>
+          <p data-i18n="sun_time" class="font-sans text-sm font-semibold text-stone-800 tracking-wider mb-4">À partir de 11h00</p>
+          <p data-i18n="sun_desc" class="font-serif text-lg text-stone-700 leading-relaxed mb-4">
+            Prolongeons doucement la magie du week-end autour d'un brunch méditerranéen au soleil à la Casa Son Tranquil avant votre retour.
+          </p>
+          <div class="pt-3 border-t border-burgundy/10">
+            <p class="font-serif text-lg font-medium text-stone-900 mb-1">Casa Son Tranquil</p>
+            <p class="font-sans text-xs text-stone-600 mb-2">62 Biniali, Sant Lluís / Maó, Menorca. Informations parking à suivre</p>
+            <a href="https://maps.app.goo.gl/bThkuCqe4bnEW2L17" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-sans uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium underline underline-offset-4">
+              <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+              <span data-i18n="open_maps">Voir sur Google Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Encadré Information Navettes -->
+    <div class="mt-10 bg-burgundy text-cream-100 rounded-2xl p-6 sm:p-8 shadow-md flex flex-col sm:flex-row items-center gap-5 fade-up">
+      <div class="w-12 h-12 rounded-full bg-cream-100/15 flex items-center justify-center shrink-0">
+        <i data-lucide="bus" class="w-6 h-6 text-cream-100"></i>
+      </div>
+      <div class="text-center sm:text-left">
+        <h4 data-i18n="shuttle_title" class="font-serif text-2xl font-semibold tracking-wide mb-1">Information Navettes — Samedi 25 Septembre</h4>
+        <p data-i18n="shuttle_desc" class="font-sans text-xs sm:text-sm text-cream-200 leading-relaxed">
+          Pour que vous profitiez pleinement de la fête en toute sérénité, des navettes privées sont prévues après la cérémonie entre l’<strong>Església del Carme</strong> et la <strong>Fortalesa de la Mola</strong>, ainsi que des rotations régulières la nuit pour rentrer de la soirée jusqu’au <strong>centre de Maó</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. COMMENT VENIR ? (VOLS PAR VILLE + LOCATION VOITURE + BUS AÉROPORT) -->
+  <!-- ===================================================================== -->
+  <section id="venir" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-cream-200/55 border-y border-burgundy/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12 fade-up">
+        <span data-i18n="travel_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Cap sur les Baléares</span>
+        <h2 data-i18n="travel_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Comment venir ?</h2>
+        <p data-i18n="travel_intro" class="font-serif italic text-lg sm:text-xl text-stone-700">
+          L’aéroport international de Minorque (MAH) se situe à seulement 10 minutes du centre de Maó. Sélectionnez votre ville de départ :
+        </p>
+      </div>
+
+      <!-- Onglets interactifs par ville de départ -->
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8 fade-up" id="city-tabs"></div>
+
+      <!-- Détail de la ville sélectionnée -->
+      <div id="city-detail-card" class="bg-cream-50 border border-burgundy/20 rounded-2xl p-6 sm:p-10 shadow-sm max-w-4xl mx-auto mb-14 fade-up"></div>
+
+      <!-- Sur place : Location de voiture & Bus / Taxi depuis l'aéroport MAH -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto fade-up">
+        
+        <!-- Location de voiture -->
+        <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-7 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-burgundy/10 text-burgundy flex items-center justify-center">
+              <i data-lucide="car" class="w-5 h-5"></i>
+            </div>
+            <h3 data-i18n="car_title" class="font-serif text-2xl sm:text-3xl text-burgundy font-semibold">Location de voiture</h3>
+          </div>
+          <p data-i18n="car_desc" class="font-serif text-lg text-stone-700 leading-relaxed mb-5">
+            Indispensable si vous souhaitez explorer les criques sauvages de l'île. Réservez tôt pour bénéficier des meilleurs tarifs de septembre :
+          </p>
+
+          <div class="space-y-4 font-sans text-xs">
+            <div class="p-3.5 rounded-xl bg-cream-100 border border-burgundy/10">
+              <p data-i18n="car_local_label" class="font-semibold text-burgundy uppercase tracking-wider mb-1.5">Compagnies locales minorquines (accessible par navette depuis l'aéroport)</p>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://www.ownerscars.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white border border-stone-200 hover:border-burgundy text-stone-800 transition-colors">Owners Cars ↗</a>
+                <a href="https://www.autosvalls.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white border border-stone-200 hover:border-burgundy text-stone-800 transition-colors">Autos Valls ↗</a>
+                <a href="https://www.menorcarent.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white border border-stone-200 hover:border-burgundy text-stone-800 transition-colors">Menorca Rent ↗</a>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-cream-100 border border-burgundy/10">
+              <p data-i18n="car_intl_label" class="font-semibold text-sage-dark uppercase tracking-wider mb-1.5">Loueurs internationaux (dans le terminal MAH)</p>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://www.hertz.fr" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white border border-stone-200 hover:border-burgundy text-stone-800 transition-colors">Hertz ↗</a>
+                <a href="https://www.europcar.fr" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white border border-stone-200 hover:border-burgundy text-stone-800 transition-colors">Europcar ↗</a>
+                <a href="https://www.avis.fr" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white border border-stone-200 hover:border-burgundy text-stone-800 transition-colors">Avis / Budget ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bus & Taxis Aéroport <-> Maó -->
+        <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-7 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-full bg-sage-light text-sage-dark flex items-center justify-center">
+                <i data-lucide="bus-front" class="w-5 h-5"></i>
+              </div>
+              <h3 data-i18n="bus_title" class="font-serif text-2xl sm:text-3xl text-burgundy font-semibold">Bus &amp; Taxis Aéroport</h3>
+            </div>
+            <p data-i18n="bus_desc" class="font-serif text-lg text-stone-700 leading-relaxed mb-5">
+              L'aéroport est aux portes de Maó. Si vous logez en centre-ville et que vous aviez prévu d'être présents uniquement le jour J, vous n'avez pas besoin de voiture pour le week-end :
+            </p>
+
+            <ul class="space-y-3 font-sans text-xs text-stone-700">
+              <li class="p-3.5 rounded-xl bg-cream-100 border border-burgundy/10">
+                <span class="font-semibold text-burgundy block mb-1" data-i18n="bus_line_title">Ligne de Bus n°10 — Aéroport ↔ Gare routière de Maó</span>
+                <span data-i18n="bus_line_info">Trajet direct de 10 à 15 min · Départs toutes les 45 min (de 05h55 à 23h25 en septembre) · Ticket à bord ~2,65 €.</span>
+              </li>
+              <li class="p-3.5 rounded-xl bg-cream-100 border border-burgundy/10">
+                <span class="font-semibold text-sage-dark block mb-1" data-i18n="taxi_title">Taxis officiels (devant le hall des arrivées)</span>
+                <span data-i18n="taxi_info">10 min jusqu'au centre ou port de Maó · Tarif moyen ~15 € (Tél. Radio Taxi Menorca : +34 971 36 71 11).</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-burgundy/10 flex flex-wrap gap-3">
+            <a href="https://mou-tmenorca.com/Documents/Documents/8477doc1220261116101750.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-burgundy text-cream-100 font-sans text-xs tracking-wider hover:bg-burgundy-dark transition-colors">
+              <span data-i18n="bus_link_1">Horaires Bus Ligne 10 (TMSA)</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="https://mou-tmenorca.com/portal.aspx?IDIOMA=5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-burgundy/30 text-burgundy font-sans text-xs tracking-wider hover:bg-burgundy/10 transition-colors">
+              <span data-i18n="bus_link_2">Réseau Bus Île (Mou-te Menorca)</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. HÉBERGEMENTS & HÔTELS (POUR TOUTES LES BOURSES + BINIARROCA)       -->
+  <!-- ===================================================================== -->
+  <section id="hotels" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-10 fade-up">
+      <span data-i18n="hotels_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Où séjourner</span>
+      <h2 data-i18n="hotels_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Hôtels &amp; Adresses</h2>
+      <p data-i18n="hotels_intro" class="font-serif italic text-lg sm:text-xl text-stone-700">
+        Une sélection d'établissements à Maó et dans ses environs proches, adaptés à toutes les envies et tous les budgets.
+      </p>
+    </div>
+
+    <!-- Filtre par budget -->
+    <div class="flex flex-wrap justify-center gap-2 mb-10 font-sans text-xs fade-up">
+      <button onclick="filterHotels('all')" class="hotel-filter-btn active px-4 py-2 rounded-full border border-burgundy bg-burgundy text-cream-100 transition-all" data-filter="all" data-i18n="filter_all">Tous les budgets</button>
+      <button onclick="filterHotels('€')" class="hotel-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-filter="€">€ · Accessible</button>
+      <button onclick="filterHotels('€€')" class="hotel-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-filter="€€">€€ · Confort</button>
+      <button onclick="filterHotels('€€€')" class="hotel-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-filter="€€€">€€€ · Boutique</button>
+      <button onclick="filterHotels('€€€€')" class="hotel-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-filter="€€€€">€€€€ · Charme &amp; Luxe</button>
+    </div>
+
+    <!-- Grille des hôtels -->
+    <div id="hotels-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 fade-up"></div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. RSVP (FORMULAIRE INTERACTIF + VENDREDI & BRUNCH + RÉCAPITULATIF)   -->
+  <!-- ===================================================================== -->
+  <section id="rsvp" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-cream-200/60 border-y border-burgundy/15">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10 fade-up">
+        <span data-i18n="rsvp_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Réponse souhaitée avant le 1er juin 2027</span>
+        <h2 data-i18n="rsvp_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-3">Confirmez votre présence</h2>
+        <p data-i18n="rsvp_intro" class="font-serif italic text-lg sm:text-xl text-stone-700">
+          Merci de remplir ce formulaire afin de nous aider à organiser au mieux chaque moment de ce week-end.
+        </p>
+      </div>
+
+      <div class="stationery-frame bg-cream-50 rounded-2xl p-6 sm:p-11 border border-burgundy/25 fade-up">
+        <form id="rsvp-form" onsubmit="handleRsvpSubmit(event)" class="space-y-6">
+          
+          <!-- Nom & Prénom(s) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="rsvp-firstname" data-i18n="rsvp_firstname" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Prénom(s) *</label>
+              <input type="text" id="rsvp-firstname" required placeholder="Ex: Camille & Thomas" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-serif text-lg text-stone-900" />
+            </div>
+            <div>
+              <label for="rsvp-lastname" data-i18n="rsvp_lastname" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Nom(s) *</label>
+              <input type="text" id="rsvp-lastname" required placeholder="Ex: Martin" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-serif text-lg text-stone-900" />
+            </div>
+          </div>
+
+          <!-- Adresse & WhatsApp -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="rsvp-address" data-i18n="rsvp_address" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Adresse postale (faire-part) *</label>
+              <input type="text" id="rsvp-address" required placeholder="12 rue des Lilas, 75011 Paris" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm text-stone-900" />
+            </div>
+            <div>
+              <label for="rsvp-phone" data-i18n="rsvp_phone" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Téléphone / WhatsApp *</label>
+              <input type="tel" id="rsvp-phone" required placeholder="+33 6 12 34 56 78" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm text-stone-900" />
+            </div>
+          </div>
+
+          <!-- Présence au mariage le samedi -->
+          <div>
+            <label data-i18n="rsvp_attending_label" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2.5">Serez-vous présent(e) au mariage le samedi 25 septembre 2027 ? *</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl border border-burgundy/25 bg-cream-100 hover:border-burgundy transition-colors">
+                <input type="radio" name="attending" value="yes" checked class="w-4 h-4 accent-burgundy" />
+                <span data-i18n="rsvp_yes" class="font-serif text-lg text-stone-900">Oui, avec grande joie !</span>
+              </label>
+              <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl border border-burgundy/25 bg-cream-100 hover:border-burgundy transition-colors">
+                <input type="radio" name="attending" value="no" class="w-4 h-4 accent-burgundy" />
+                <span data-i18n="rsvp_no" class="font-serif text-lg text-stone-900">Malheureusement non</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- LES 2 CASES À COCHER : VENDREDI SOIR & BRUNCH DIMANCHE -->
+          <div class="p-5 rounded-2xl bg-sage-light/70 border border-sage/30 space-y-3.5">
+            <p data-i18n="rsvp_events_title" class="font-sans text-xs uppercase tracking-wider text-sage-dark font-semibold">Autres temps forts du week-end :</p>
+            
+            <label class="cursor-pointer flex items-start gap-3.5">
+              <input type="checkbox" id="rsvp-friday" class="mt-1 w-5 h-5 rounded accent-burgundy shrink-0" />
+              <span class="font-serif text-lg text-stone-900 leading-snug" data-i18n="rsvp_friday_check">
+                Je serai présent(e) le vendredi 24 septembre au soir (19h–23h au chiringuito du port de Maó)
+              </span>
+            </label>
+
+            <label class="cursor-pointer flex items-start gap-3.5">
+              <input type="checkbox" id="rsvp-brunch" class="mt-1 w-5 h-5 rounded accent-burgundy shrink-0" />
+              <span class="font-serif text-lg text-stone-900 leading-snug" data-i18n="rsvp_brunch_check">
+                Je serai présent(e) au brunch du dimanche 26 septembre (à partir de 11h à la Casa Son Tranquil)
+              </span>
+            </label>
+          </div>
+
+          <!-- Nombre d'adultes / enfants, Babysitter & Besoin navettes -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="rsvp-adults" data-i18n="rsvp_adults" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Nombre d'adultes</label>
+              <select id="rsvp-adults" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+            <div>
+              <label for="rsvp-children" data-i18n="rsvp_children" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Nombre d'enfants</label>
+              <select id="rsvp-children" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm">
+                <option value="0" selected>0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+            </div>
+            <div>
+              <label for="rsvp-babysitter" data-i18n="rsvp_babysitter" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Babysitter pendant la soirée ?</label>
+              <select id="rsvp-babysitter" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm">
+                <option value="no" selected data-i18n="babysitter_opt_no">Non</option>
+                <option value="yes" data-i18n="babysitter_opt_yes">Oui</option>
+              </select>
+            </div>
+            <div>
+              <label for="rsvp-shuttle" data-i18n="rsvp_shuttle" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Navettes samedi ?</label>
+              <select id="rsvp-shuttle" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm">
+                <option value="both" data-i18n="shuttle_opt_both">Église → Mola &amp; Retour Maó</option>
+                <option value="return" data-i18n="shuttle_opt_ret">Retour Mola → Maó uniquement</option>
+                <option value="none" data-i18n="shuttle_opt_no">Non, autonome</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Régimes alimentaires / Allergies & Chanson -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="rsvp-diet" data-i18n="rsvp_diet" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Allergies ou régime particulier</label>
+              <input type="text" id="rsvp-diet" placeholder="Végétarien, sans gluten, allergie..." class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-serif text-lg" />
+            </div>
+            <div>
+              <label for="rsvp-song" data-i18n="rsvp_song" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Une chanson pour vous faire danser</label>
+              <input type="text" id="rsvp-song" placeholder="Titre & artiste..." class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-serif text-lg" />
+            </div>
+          </div>
+
+          <!-- Petit mot -->
+          <div>
+            <label for="rsvp-message" data-i18n="rsvp_message" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Un petit mot pour les mariés</label>
+            <textarea id="rsvp-message" rows="3" placeholder="Écrivez-nous quelques lignes..." class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-serif text-lg"></textarea>
+          </div>
+
+          <div class="text-center pt-2">
+            <button type="submit" data-i18n="rsvp_submit" class="px-9 py-3.5 rounded-full bg-burgundy text-cream-100 font-sans text-xs uppercase tracking-[0.22em] font-medium hover:bg-burgundy-dark transition-all shadow-md">
+              Envoyer ma réponse
+            </button>
+          </div>
+        </form>
+
+        <!-- Message de confirmation élégant après soumission -->
+        <div id="rsvp-confirmation" class="hidden text-center py-6 space-y-4">
+          <div class="w-14 h-14 rounded-full bg-sage-light text-sage-dark flex items-center justify-center mx-auto">
+            <i data-lucide="check" class="w-7 h-7"></i>
+          </div>
+          <h3 data-i18n="rsvp_thanks_title" class="font-script text-5xl text-burgundy">Merci infiniment !</h3>
+          <p id="rsvp-summary-text" class="font-serif text-xl text-stone-800 max-w-lg mx-auto leading-relaxed"></p>
+          <div class="pt-3">
+            <button onclick="resetRsvpForm()" data-i18n="rsvp_edit_btn" class="font-sans text-xs uppercase tracking-wider text-burgundy underline underline-offset-4">
+              Modifier ma réponse
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. LISTE DE MARIAGE (MILLE MERCIS MARIAGE)                            -->
+  <!-- ===================================================================== -->
+  <section id="liste" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto text-center fade-up">
+    <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-8 sm:p-14 shadow-sm relative overflow-hidden">
+      <!-- Ornement arum subtil -->
+      <svg class="w-14 h-16 mx-auto mb-4 text-burgundy" viewBox="0 0 60 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M30 68C30 52 29 38 30 26" stroke="#6E7D63" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M30 33C20 31 15 20 22 10C26 4 33 3 38 8C44 14 40 27 30 33Z" fill="#6B1D24" fill-opacity="0.9"/>
+        <path d="M29 24C29 18 30 14 31 12" stroke="#F4EDE3" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+
+      <span data-i18n="reg_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Votre présence est notre plus beau cadeau</span>
+      <h2 data-i18n="reg_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Liste de Mariage</h2>
+      <p data-i18n="reg_desc" class="font-serif text-xl text-stone-700 max-w-xl mx-auto leading-relaxed mb-8">
+        Votre venue jusqu'à Minorque pour célébrer notre union est déjà le plus précieux des présents. Si vous souhaitez toutefois nous gâter et contribuer à notre voyage de noces, vous pouvez consulter notre liste en ligne :
+      </p>
+
+      <a id="mille-mercis-link" href="https://www.millemercismariage.com/carlaetjulien/liste.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-burgundy text-cream-100 font-sans text-xs uppercase tracking-[0.2em] hover:bg-burgundy-dark transition-all shadow-md">
+        <i data-lucide="gift" class="w-4 h-4"></i>
+        <span data-i18n="reg_btn">Accéder à notre liste Mille Mercis</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. DÉCOUVRIR MINORQUE — CÔTÉ EST & BONNES ADRESSES                    -->
+  <!-- ===================================================================== -->
+  <section id="decouvrir" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-cream-200/55 border-y border-burgundy/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10 fade-up">
+        <span data-i18n="disc_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Réserve de Biosphère</span>
+        <h2 data-i18n="disc_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Découvrir Minorque</h2>
+        <p data-i18n="disc_intro" class="font-serif italic text-lg sm:text-xl text-stone-700">
+          Nos criques préférées sur la côte Est, nos balades coup de cœur et nos meilleures tables autour de Maó (dont El Náutico et Binifadet).
+        </p>
+      </div>
+
+      <!-- Filtres de catégories -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10 font-sans text-xs fade-up">
+        <button onclick="filterPlaces('all')" class="place-filter-btn active px-4 py-2 rounded-full border border-burgundy bg-burgundy text-cream-100 transition-all" data-cat="all" data-i18n="disc_all">Tout voir</button>
+        <button onclick="filterPlaces('beach')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="beach" data-i18n="disc_beaches">Plages &amp; Criques (Est)</button>
+        <button onclick="filterPlaces('activity')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="activity" data-i18n="disc_activities">Activités &amp; Balades</button>
+        <button onclick="filterPlaces('restaurant')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="restaurant" data-i18n="disc_restaurants">Restaurants &amp; Tables</button>
+      </div>
+
+      <!-- Grille des adresses -->
+      <div id="places-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 fade-up"></div>
+    </div>
+  </section>
+
+<!-- ===================================================================== -->
+  <!-- 8. GALERIE PHOTOMATON DE CARLA & JULIEN (AFFICHAGE STATIQUE PERMANENT)-->
+  <!-- ===================================================================== -->
+  <section id="photomaton" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span data-i18n="pb_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Souvenirs &amp; Clins d'œil</span>
+      <h2 data-i18n="pb_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Photomaton de Carla &amp; Julien</h2>
+      <p data-i18n="pb_intro" class="font-serif italic text-lg sm:text-xl text-stone-700">
+        Quelques instants volés de notre histoire en attendant de créer de nouveaux souvenirs ensemble à Minorque.
+      </p>
+    </div>
+
+    <!-- Deux bandes Photomaton vintage statiques et affichées en permanence -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-3xl mx-auto pt-2">
+      
+      <!-- Bande 1 -->
+      <div class="photobooth-strip rounded-sm -rotate-1 max-w-sm mx-auto w-full">
+        <div class="space-y-3">
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-1.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 1"
+              class="w-full h-full object-cover sepia-[0.1] contrast-105 block"
+            />
+          </div>
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-2.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 2"
+              class="w-full h-full object-cover sepia-[0.1] contrast-105 block"
+            />
+          </div>
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-3.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 3"
+              class="w-full h-full object-cover sepia-[0.1] contrast-105 block"
+            />
+          </div>
+        </div>
+        <div class="pt-4 text-center">
+          <p class="font-script text-3xl text-burgundy">Carla &amp; Julien</p>
+          <p class="font-sans text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-0.5">Paris · Menorca</p>
+        </div>
+      </div>
+
+      <!-- Bande 2 -->
+      <div class="photobooth-strip rounded-sm rotate-1 max-w-sm mx-auto w-full">
+        <div class="space-y-3">
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-4.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 4"
+              class="w-full h-full object-cover grayscale contrast-110 block"
+            />
+          </div>
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-5.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 5"
+              class="w-full h-full object-cover grayscale contrast-110 block"
+            />
+          </div>
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-6.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 6"
+              class="w-full h-full object-cover grayscale contrast-110 block"
+            />
+          </div>
+        </div>
+        <div class="pt-4 text-center">
+          <p class="font-script text-3xl text-burgundy">25 · 09 · 2027</p>
+          <p class="font-sans text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-0.5">Maó, Illes Balears</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PIED DE PAGE ÉLÉGANT                                                  -->
+  <!-- ===================================================================== -->
+  <footer class="bg-burgundy-dark text-cream-200 py-14 px-4 text-center">
+    <p class="font-script text-5xl text-cream-100 mb-2">Carla &amp; Julien</p>
+    <p data-i18n="footer_date" class="font-serif italic text-lg text-cream-300 mb-4">25 septembre 2027 · Maó, Menorca</p>
+    <div class="w-16 h-px bg-cream-100/25 mx-auto my-5"></div>
+    <p data-i18n="footer_note" class="font-sans text-xs tracking-widest uppercase text-cream-300/80">
+      Avec tout notre amour · Hâte de vous retrouver sous le soleil de Minorque
+    </p>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODALE D'AJOUT D'UNE NOUVELLE BONNE ADRESSE (MINORQUE)                -->
+  <!-- ===================================================================== -->
+  <div id="add-place-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-900/60 backdrop-blur-sm p-4">
+    <div class="bg-cream-50 border border-burgundy/30 rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="toggleAddPlaceModal()" class="absolute top-4 right-4 text-stone-500 hover:text-burgundy p-1">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <h3 data-i18n="modal_add_title" class="font-script text-4xl text-burgundy mb-2">Ajouter une adresse</h3>
+      <p data-i18n="modal_add_sub" class="font-serif italic text-base text-stone-600 mb-5">Complétez votre carnet d'adresses à Minorque :</p>
+
+      <form onsubmit="handleAddPlace(event)" class="space-y-4 font-sans text-xs">
+        <div>
+          <label class="block uppercase tracking-wider text-stone-700 mb-1" data-i18n="modal_cat">Catégorie</label>
+          <select id="new-place-cat" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-100 border border-burgundy/25">
+            <option value="restaurant">Restaurant / Table</option>
+            <option value="beach">Plage / Crique</option>
+            <option value="activity">Activité / Balade</option>
+          </select>
+        </div>
+        <div>
+          <label class="block uppercase tracking-wider text-stone-700 mb-1" data-i18n="modal_name">Nom du lieu *</label>
+          <input type="text" id="new-place-name" required placeholder="Ex: Cova d'en Xoroi" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-100 border border-burgundy/25" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block uppercase tracking-wider text-stone-700 mb-1" data-i18n="modal_area">Secteur</label>
+            <input type="text" id="new-place-area" placeholder="Ex: Cala en Porter" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-100 border border-burgundy/25" />
+          </div>
+          <div>
+            <label class="block uppercase tracking-wider text-stone-700 mb-1" data-i18n="modal_budget">Gamme (optionnel)</label>
+            <select id="new-place-price" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-100 border border-burgundy/25">
+              <option value="">—</option>
+              <option value="€">€</option>
+              <option value="€€">€€</option>
+              <option value="€€€">€€€</option>
+              <option value="€€€€">€€€€</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block uppercase tracking-wider text-stone-700 mb-1" data-i18n="modal_desc">Description *</label>
+          <textarea id="new-place-desc" rows="2" required placeholder="Pourquoi vous recommandez ce lieu..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-100 border border-burgundy/25"></textarea>
+        </div>
+        <div>
+          <label class="block uppercase tracking-wider text-stone-700 mb-1">Lien Google Maps / Site</label>
+          <input type="url" id="new-place-url" placeholder="https://maps.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-100 border border-burgundy/25" />
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button type="button" onclick="toggleAddPlaceModal()" class="px-4 py-2 rounded-full border border-stone-300 text-stone-600" data-i18n="modal_cancel">Annuler</button>
+          <button type="submit" class="px-5 py-2 rounded-full bg-burgundy text-cream-100 uppercase tracking-wider" data-i18n="modal_save">Enregistrer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notification Toast discrète -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-burgundy-dark text-cream-100 font-sans text-xs tracking-wider px-5 py-3 rounded-full shadow-xl border border-cream-100/20"></div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT : TRADUCTION FR/ES, DONNÉES DYNAMIQUES & INTERACTIVITÉ     -->
+  <!-- ===================================================================== -->
+  <script>
+    let currentLang = 'fr';
+    let selectedCity = 'paris';
+    let currentHotelFilter = 'all';
+    let currentPlaceFilter = 'all';
+
+    /* ------------------------------------------------------------------- */
+    /* 1. DICTIONNAIRE BILINGUE FR / ES                                    */
+    /* ------------------------------------------------------------------- */
+    const i18n = {
+      fr: {
+        nav_program: "Programme",
+        nav_travel: "Comment venir",
+        nav_hotels: "Hôtels",
+        nav_rsvp: "RSVP",
+        nav_registry: "Liste",
+        nav_discover: "Minorque",
+        nav_photobooth: "Photomaton",
+        hero_families: "Avec leurs familles",
+        hero_subtitle: "Ont le plaisir de vous convier à leur mariage",
+        hero_date: "25 septembre 2027",
+        hero_cta: "Confirmer ma présence",
+        prog_kicker: "Trois jours à Minorque",
+        prog_title: "Le Programme",
+        prog_intro: "Nous avons hâte de célébrer ce week-end entourés de ceux que nous aimons, entre mer, pierre dorée et douceur méditerranéenne.",
+        fri_day: "Vendredi 24 Septembre",
+        fri_title: "Apéro de bienvenue",
+        fri_desc: "Pour lancer les festivités les pieds presque dans l'eau, retrouvons-nous autour d'un verre et de tapas dans un chiringuito sur le port de Maó.",
+        fri_loc: "Port de Maó — Lieu exact à déterminer (communiqué prochainement)",
+        sat_badge: "Le Grand Jour",
+        sat_day: "Samedi 25 Septembre",
+        sat_ceremony_title: "Cérémonie religieuse",
+        sat_reception_title: "Réception & Soirée",
+        sat_reception_time: "Début des festivités à 18h",
+        sat_plan_title: "Déroulé de la soirée",
+        sat_cocktail: "Cocktail face à la mer",
+        sat_cocktail_sub: "Terrasses de La Mola",
+        sat_dinner: "Dîner sous les étoiles",
+        sat_dinner_sub: "Cour d’honneur",
+        sat_party: "Soirée dansante",
+        sat_party_sub: "Musique & festivités",
+        open_maps: "Voir sur Google Maps",
+        sun_day: "Dimanche 26 Septembre",
+        sun_title: "Brunch du lendemain",
+        sun_time: "À partir de 11h00",
+        sun_desc: "Prolongeons doucement la magie du week-end autour d'un brunch méditerranéen au soleil à la Casa Son Tranquil avant votre retour.",
+        shuttle_title: "Information Navettes — Samedi 25 Septembre",
+        shuttle_desc: "Pour que vous profitiez pleinement de la fête en toute sérénité, des navettes privées sont prévues après la cérémonie entre l’Església del Carme et la Fortalesa de la Mola, ainsi que des rotations régulières la nuit pour rentrer de la soirée jusqu’au centre de Maó.",
+        travel_kicker: "Cap sur les Baléares",
+        travel_title: "Comment venir ?",
+        travel_intro: "L’aéroport international de Minorque (MAH) se situe à seulement 10 minutes du centre de Maó. Sélectionnez votre ville de départ :",
+        car_title: "Location de voiture",
+        car_desc: "Indispensable si vous souhaitez explorer les criques sauvages de l'île. Réservez tôt pour bénéficier des meilleurs tarifs de septembre :",
+        car_local_label: "Compagnies locales minorquines (recommandées, sans frais cachés)",
+        car_intl_label: "Loueurs internationaux (dans le terminal MAH)",
+        bus_title: "Bus & Taxis Aéroport",
+        bus_desc: "L'aéroport est aux portes de Maó. Si vous logez en centre-ville, vous n'avez pas besoin de voiture pour le week-end du mariage. Uniquement pour le jour J, des navettes sont prévues entre l'église/centre de Maó et le lieu du mariage :",
+        bus_line_title: "Ligne de Bus n°10 — Aéroport ↔ Gare routière de Maó",
+        bus_line_info: "Trajet direct de 10 à 15 min · Départs toutes les 30 min (de 05h55 à 23h25 en septembre) · Ticket à bord ~2,65 €.",
+        taxi_title: "Taxis officiels (devant le hall des arrivées)",
+        taxi_info: "10 min jusqu'au centre ou port de Maó · Tarif moyen ~15 € (Tél. Radio Taxi Menorca : +34 971 36 71 11).",
+        bus_link_1: "Horaires Bus Ligne 10 (TMSA)",
+        bus_link_2: "Réseau Bus Île (Mou-te Menorca)",
+        hotels_kicker: "Où séjourner",
+        hotels_title: "Hôtels & Adresses",
+        hotels_intro: "Une sélection d'établissements à Maó et dans ses environs proches, adaptés à toutes les envies et tous les budgets.",
+        filter_all: "Tous les budgets",
+        rsvp_kicker: "Réponse souhaitée avant le 1er juin 2027",
+        rsvp_title: "Confirmez votre présence",
+        rsvp_intro: "Merci de remplir ce formulaire afin de nous aider à organiser au mieux chaque moment de ce week-end.",
+        rsvp_firstname: "Prénom(s) *",
+        rsvp_lastname: "Nom(s) *",
+        rsvp_address: "Adresse postale (faire-part) *",
+        rsvp_phone: "Téléphone / WhatsApp *",
+        rsvp_attending_label: "Serez-vous présent(e) au mariage le samedi 25 septembre 2027 ? *",
+        rsvp_yes: "Oui, avec grande joie !",
+        rsvp_no: "Malheureusement non",
+        rsvp_events_title: "Autres temps forts du week-end :",
+        rsvp_friday_check: "Je serai présent(e) le vendredi 24 septembre au soir (19h–23h au chiringuito du port de Maó)",
+        rsvp_brunch_check: "Je serai présent(e) au brunch du dimanche 26 septembre (à partir de 11h à la Casa Son Tranquil)",
+        rsvp_adults: "Nombre d'adultes",
+        rsvp_children: "Nombre d'enfants",
+        rsvp_babysitter: "Babysitter pendant la soirée ?",
+        babysitter_opt_no: "Non",
+        babysitter_opt_yes: "Oui",
+        rsvp_shuttle: "Navettes samedi ?",
+        shuttle_opt_both: "Église → Mola & Retour Maó",
+        shuttle_opt_ret: "Retour Mola → Maó uniquement",
+        shuttle_opt_no: "Non, autonome",
+        rsvp_diet: "Allergies ou régime particulier",
+        rsvp_song: "Une chanson pour vous faire danser",
+        rsvp_message: "Un petit mot pour les mariés",
+        rsvp_submit: "Envoyer ma réponse",
+        rsvp_thanks_title: "Merci infiniment !",
+        rsvp_edit_btn: "Modifier ma réponse",
+        reg_kicker: "Votre présence est notre plus beau cadeau",
+        reg_title: "Liste de Mariage",
+        reg_desc: "Votre venue jusqu'à Minorque pour célébrer notre union est déjà le plus précieux des présents. Si vous souhaitez toutefois nous gâter et contribuer à notre voyage de noces, vous pouvez consulter notre liste en ligne :",
+        reg_btn: "Accéder à notre liste Mille Mercis",
+        disc_kicker: "Réserve de Biosphère",
+        disc_title: "Découvrir Minorque",
+        disc_intro: "Nos criques préférées sur la côte Est, nos balades coup de cœur et nos meilleures tables autour de Maó (dont El Náutico et Binifadet).",
+        disc_all: "Tout voir",
+        disc_beaches: "Plages & Criques (Est)",
+        disc_activities: "Activités & Balades",
+        disc_restaurants: "Restaurants & Tables",
+        disc_add_btn: "Ajouter une adresse",
+        pb_kicker: "Souvenirs & Clins d'œil",
+        pb_title: "Photomaton de Carla & Julien",
+        pb_intro: "Quelques instants volés de notre histoire en attendant de créer de nouveaux souvenirs ensemble à Minorque.",
+        footer_date: "25 septembre 2027 · Maó, Menorca",
+        footer_note: "Avec tout notre amour · Hâte de vous retrouver sous le soleil de Minorque",
+        modal_add_title: "Ajouter une adresse",
+        modal_add_sub: "Complétez votre carnet d'adresses à Minorque :",
+        modal_cat: "Catégorie",
+        modal_name: "Nom du lieu *",
+        modal_area: "Secteur",
+        modal_budget: "Gamme (optionnel)",
+        modal_desc: "Description *",
+        modal_cancel: "Annuler",
+        modal_save: "Enregistrer"
+      },
+      es: {
+        nav_program: "Programa",
+        nav_travel: "Cómo llegar",
+        nav_hotels: "Hoteles",
+        nav_rsvp: "RSVP",
+        nav_registry: "Lista",
+        nav_discover: "Menorca",
+        nav_photobooth: "Fotomatón",
+        hero_families: "Junto con sus familias",
+        hero_subtitle: "Tienen el placer de invitaros a celebrar su boda",
+        hero_date: "25 de septiembre de 2027",
+        hero_cta: "Confirmar asistencia",
+        prog_kicker: "Tres días en Menorca",
+        prog_title: "El Programa",
+        prog_intro: "Tenemos muchas ganas de celebrar este fin de semana rodeados de las personas que más queremos, entre el mar, la piedra de marés y la calma mediterránea.",
+        fri_day: "Viernes 24 de Septiembre",
+        fri_title: "Copa de bienvenida",
+        fri_desc: "Para inaugurar las celebraciones junto al mar, nos encontraremos para tomar algo y picar unas tapas en un chiringuito del puerto de Maó.",
+        fri_loc: "Puerto de Maó — Lugar exacto por determinar (lo comunicaremos pronto)",
+        sat_badge: "El Gran Día",
+        sat_day: "Sábado 25 de Septiembre",
+        sat_ceremony_title: "Ceremonia religiosa",
+        sat_reception_title: "Recepción & Fiesta",
+        sat_reception_time: "Inicio de las festividades a las 18:00",
+        sat_plan_title: "Plan de la velada",
+        sat_cocktail: "Aperitivo frente al mar",
+        sat_cocktail_sub: "Terrazas de La Mola",
+        sat_dinner: "Cena bajo las estrellas",
+        sat_dinner_sub: "Patio de armas",
+        sat_party: "Fiesta y baile",
+        sat_party_sub: "Música y celebración",
+        open_maps: "Ver en Google Maps",
+        sun_day: "Domingo 26 de Septiembre",
+        sun_title: "Brunch del domingo",
+        sun_time: "A partir de las 11:00 h",
+        sun_desc: "Alarguemos juntos la magia del fin de semana con un brunch mediterráneo al sol en Casa Son Tranquil antes de vuestro regreso.",
+        shuttle_title: "Información Autobuses — Sábado 25 de Septiembre",
+        shuttle_desc: "Para que disfrutéis plenamente de la fiesta sin preocupaciones, habrá autobuses privados tras la ceremonia desde la Església del Carme hasta la Fortalesa de la Mola, así como servicio de regreso por la noche hasta el centro de Maó.",
+        travel_kicker: "Rumbo a Baleares",
+        travel_title: "¿Cómo llegar?",
+        travel_intro: "El aeropuerto internacional de Menorca (MAH) está a tan solo 10 minutos del centro de Maó. Seleccionad vuestra ciudad de origen:",
+        car_title: "Alquiler de coche",
+        car_desc: "Imprescindible si queréis recorrer las calas vírgenes de la isla. Recomendamos reservar con antelación para obtener las mejores tarifas de septiembre:",
+        car_local_label: "Compañías locales menorquinas (recomendadas, sin cargos ocultos)",
+        car_intl_label: "Alquiler internacional y económico (en la terminal MAH)",
+        bus_title: "Autobús y Taxis Aeropuerto",
+        bus_desc: "El aeropuerto está al lado de Maó. Si os alojáis en el centro, no necesitaréis coche para los eventos de la boda:",
+        bus_line_title: "Línea de Autobús n.º 10 — Aeropuerto ↔ Estación de Maó",
+        bus_line_info: "Trayecto directo de 10-15 min · Salidas cada 30 min (de 05:55 a 23:25 en septiembre) · Billete a bordo ~2,65 €.",
+        taxi_title: "Taxis oficiales (frente a la salida de llegadas)",
+        taxi_info: "10 min hasta el centro o puerto de Maó · Tarifa media ~15 € (Tel. Radio Taxi Menorca: +34 971 36 71 11).",
+        bus_link_1: "Horarios Bus Línea 10 (TMSA)",
+        bus_link_2: "Red de Buses Isla (Mou-te Menorca)",
+        hotels_kicker: "Dónde alojarse",
+        hotels_title: "Hoteles y Alojamiento",
+        hotels_intro: "Una selección de alojamientos en Maó y alrededores para todos los gustos y presupuestos.",
+        filter_all: "Todos los precios",
+        rsvp_kicker: "Se ruega confirmación antes del 1 de junio de 2027",
+        rsvp_title: "Confirmación de Asistencia",
+        rsvp_intro: "Por favor, rellenad este formulario para ayudarnos a organizar cada detalle de este fin de semana.",
+        rsvp_firstname: "Nombre(s) *",
+        rsvp_lastname: "Apellido(s) *",
+        rsvp_address: "Dirección postal (invitaciones) *",
+        rsvp_phone: "Teléfono / WhatsApp *",
+        rsvp_attending_label: "¿Asistiréis a la boda el sábado 25 de septiembre de 2027? *",
+        rsvp_yes: "¡Sí, allí estaremos con mucha ilusión!",
+        rsvp_no: "Lamentablemente no podremos asistir",
+        rsvp_events_title: "Otros momentos del fin de semana:",
+        rsvp_friday_check: "Asistiré el viernes 24 de septiembre por la noche (19:00–23:00 en el chiringuito del puerto de Maó)",
+        rsvp_brunch_check: "Asistiré al brunch del domingo 26 de septiembre (a partir de las 11:00 en Casa Son Tranquil)",
+        rsvp_adults: "Número de adultos",
+        rsvp_children: "Número de niños",
+        rsvp_babysitter: "¿Babysitter durante la fiesta?",
+        babysitter_opt_no: "No",
+        babysitter_opt_yes: "Sí",
+        rsvp_shuttle: "¿Autobús el sábado?",
+        shuttle_opt_both: "Iglesia → Mola y Regreso Maó",
+        shuttle_opt_ret: "Solo regreso Mola → Maó",
+        shuttle_opt_no: "No, vamos por nuestra cuenta",
+        rsvp_diet: "Alergias o dieta especial",
+        rsvp_song: "Una canción para bailar hasta las 4h",
+        rsvp_message: "Unas palabras para los novios",
+        rsvp_submit: "Enviar confirmación",
+        rsvp_thanks_title: "¡Muchísimas gracias!",
+        rsvp_edit_btn: "Modificar mi respuesta",
+        reg_kicker: "Vuestra presencia es nuestro mejor regalo",
+        reg_title: "Lista de Boda",
+        reg_desc: "Vuestro viaje hasta Menorca para acompañarnos en este día es ya el mayor regalo. Si aun así deseáis tener un detalle con nosotros para nuestra luna de miel, podéis consultar nuestra lista aquí:",
+        reg_btn: "Ir a nuestra lista Mille Mercis",
+        disc_kicker: "Reserva de la Biosfera",
+        disc_title: "Descubrir Menorca",
+        disc_intro: "Nuestras calas favoritas en la costa Este, paseos imprescindibles y nuestros restaurantes recomendados cerca de Maó (incluidos El Náutico y Binifadet).",
+        disc_all: "Ver todo",
+        disc_beaches: "Playas y Calas (Este)",
+        disc_activities: "Actividades y Paseos",
+        disc_restaurants: "Restaurantes y Mesas",
+        disc_add_btn: "Añadir recomendación",
+        pb_kicker: "Recuerdos y Complicidad",
+        pb_title: "Fotomatón de Carla & Julien",
+        pb_intro: "Algunos instantes de nuestra historia mientras esperamos crear nuevos recuerdos juntos en Menorca.",
+        footer_date: "25 de septiembre de 2027 · Maó, Menorca",
+        footer_note: "Con todo nuestro cariño · Deseando veros bajo el sol de Menorca",
+        modal_add_title: "Añadir un lugar",
+        modal_add_sub: "Amplía la guía de recomendaciones en Menorca:",
+        modal_cat: "Categoría",
+        modal_name: "Nombre del lugar *",
+        modal_area: "Zona",
+        modal_budget: "Presupuesto (opcional)",
+        modal_desc: "Descripción *",
+        modal_cancel: "Cancelar",
+        modal_save: "Guardar"
+      }
+    };
+
+    /* ------------------------------------------------------------------- */
+    /* 2. DONNÉES : VILLES DE DÉPART VERS MAÓ (MAH)                        */
+    /* ------------------------------------------------------------------- */
+    const travelCities = {
+      paris: {
+        name: { fr: "Paris", es: "París" },
+        duration: "~2h00",
+        airlines: "Transavia, Vueling, EasyJet",
+        fr: {
+          title: "Depuis Paris (ORY / CDG) → Minorque (MAH)",
+          direct: "Vols directs saisonniers fréquents (en septembre, plusieurs vols par semaine) opérés par Transavia (Orly), Vueling (Orly) et EasyJet (CDG) en environ 2h00.",
+          connecting: "Alternative toute l'année : Vol avec escale courte à Barcelone (BCN) ou Palma de Majorque (PMI) via Vueling ou Iberia (environ 3h30 à 4h15 porte à porte).",
+          tip: "Conseil : Surveillez l'ouverture des ventes Transavia et Vueling dès l'automne 2026 pour obtenir les meilleurs tarifs."
+        },
+        es: {
+          title: "Desde París (ORY / CDG) → Menorca (MAH)",
+          direct: "Vuelos directos de temporada frecuentes en septiembre operados por Transavia (Orly), Vueling (Orly) y EasyJet (CDG) en unas 2h00.",
+          connecting: "Alternativa todo el año: Vuelo con escala rápida en Barcelona (BCN) o Palma de Mallorca (PMI) con Vueling o Iberia.",
+          tip: "Consejo: Reservad con antelación al abrirse los calendarios de otoño 2026 para conseguir las mejores tarifas."
+        }
+      },
+      strasbourg: {
+        name: { fr: "Strasbourg", es: "Estrasburgo" },
+        duration: "~1h55 (via Bâle) / ~4h (escale)",
+        airlines: "EasyJet (Bâle-Mulhouse), Iberia, Vueling",
+        fr: {
+          title: "Depuis Strasbourg (SXB) ou Bâle-Mulhouse (BSL) → Minorque (MAH)",
+          direct: "Option la plus rapide (vol direct ~1h55) : Départ depuis l'EuroAirport Bâle-Mulhouse-Fribourg (à 1h15 en train TER ou voiture depuis Strasbourg) avec EasyJet qui assure des vols directs vers Maó en septembre.",
+          connecting: "Depuis Strasbourg-Entzheim (SXB) : Vols avec escale à Barcelone ou Madrid via Volotea / Iberia.",
+          tip: "Conseil : Le TER Strasbourg → Saint-Louis + navette EuroAirport prend environ 1h25."
+        },
+        es: {
+          title: "Desde Estrasburgo (SXB) o Basilea-Mulhouse (BSL) → Menorca (MAH)",
+          direct: "Opción más rápida (vuelo directo ~1h55): Salida desde EuroAirport Basilea-Mulhouse (a 1h15 en tren o coche desde Estrasburgo) con vuelos directos de EasyJet en septiembre.",
+          connecting: "Desde Estrasburgo (SXB): Vuelos con escala en Barcelona o Madrid con Volotea / Iberia.",
+          tip: "Consejo: El tren TER Estrasburgo → Saint-Louis + lanzadera al aeropuerto tarda solo 1h25."
+        }
+      },
+      lyon: {
+        name: { fr: "Lyon", es: "Lyon" },
+        duration: "~1h35",
+        airlines: "EasyJet, Volotea, Vueling",
+        fr: {
+          title: "Depuis Lyon Saint-Exupéry (LYS) → Minorque (MAH)",
+          direct: "Vols directs saisonniers en 1h35 opérés par EasyJet et Volotea (plusieurs liaisons par semaine en septembre).",
+          connecting: "Alternative : Vol via Barcelone avec Vueling en environ 3h30.",
+          tip: "Conseil : Ligne très prisée en septembre, pensez à réserver vos billets dès le printemps 2027."
+        },
+        es: {
+          title: "Desde Lyon Saint-Exupéry (LYS) → Menorca (MAH)",
+          direct: "Vuelos directos de temporada en 1h35 operados por EasyJet y Volotea (varias frecuencias semanales en septiembre).",
+          connecting: "Alternativa: Vuelo vía Barcelona con Vueling en unas 3h30.",
+          tip: "Consejo: Ruta muy demandada en septiembre, recomendamos reservar en primavera de 2027."
+        }
+      },
+      bordeaux: {
+        name: { fr: "Bordeaux", es: "Burdeos" },
+        duration: "~1h35",
+        airlines: "Volotea, EasyJet, Vueling",
+        fr: {
+          title: "Depuis Bordeaux-Mérignac (BOD) → Minorque (MAH)",
+          direct: "Vols directs saisonniers en 1h35 opérés par Volotea et EasyJet durant tout le mois de septembre.",
+          connecting: "Alternative : Correspondance rapide à Barcelone (Vueling) ou Madrid (Iberia).",
+          tip: "Conseil : Volotea propose régulièrement des départs le jeudi/vendredi et retours le dimanche/lundi."
+        },
+        es: {
+          title: "Desde Burdeos-Mérignac (BOD) → Menorca (MAH)",
+          direct: "Vuelos directos de temporada en 1h35 operados por Volotea y EasyJet durante todo septiembre.",
+          connecting: "Alternativa: Conexión rápida vía Barcelona (Vueling) o Madrid (Iberia).",
+          tip: "Consejo: Volotea suele operar salidas jueves/viernes y regresos domingo/lunes."
+        }
+      },
+      geneve: {
+        name: { fr: "Genève", es: "Ginebra" },
+        duration: "~1h45",
+        airlines: "EasyJet, Swiss",
+        fr: {
+          title: "Depuis Genève Cointrin (GVA) → Minorque (MAH)",
+          direct: "Vols directs saisonniers en 1h45 opérés par EasyJet Switzerland et Swiss (liaisons régulières en septembre).",
+          connecting: "Alternative : Via Barcelone (Vueling / Swiss) ou Palma de Majorque.",
+          tip: "Conseil : Très pratique et rapide, à moins de deux heures de vol de Maó."
+        },
+        es: {
+          title: "Desde Ginebra Cointrin (GVA) → Menorca (MAH)",
+          direct: "Vuelos directos de temporada en 1h45 operados por EasyJet Switzerland y Swiss (frecuencias regulares en septiembre).",
+          connecting: "Alternativa: Vía Barcelona (Vueling / Swiss) o Palma de Mallorca.",
+          tip: "Consejo: Muy cómodo y rápido, a menos de dos horas de vuelo de Maó."
+        }
+      },
+      vienne: {
+        name: { fr: "Vienne", es: "Viena" },
+        duration: "~2h15 (direct) / ~4h (escale)",
+        airlines: "Austrian Airlines, Ryanair, Vueling",
+        fr: {
+          title: "Depuis Vienne-Schwechat (VIE) → Minorque (MAH)",
+          direct: "Vols directs saisonniers en environ 2h15 opérés par Austrian Airlines et Ryanair (liaisons hebdomadaires en septembre).",
+          connecting: "Alternative : Correspondance à Barcelone (Vueling), Palma de Majorque ou Zurich/Munich (Austrian / Lufthansa).",
+          tip: "Conseil : Les vols directs depuis Vienne sont saisonniers, pensez à réserver en avance pour le mois de septembre."
+        },
+        es: {
+          title: "Desde Viena-Schwechat (VIE) → Menorca (MAH)",
+          direct: "Vuelos directos de temporada en unas 2h15 operados por Austrian Airlines y Ryanair (frecuencias semanales en septiembre).",
+          connecting: "Alternativa: Escala en Barcelona (Vueling), Palma de Mallorca o Zúrich/Múnich (Austrian / Lufthansa).",
+          tip: "Consejo: Los vuelos directos desde Viena son estacionales, conviene reservar con antelación para septiembre."
+        }
+      },
+      barcelone: {
+        name: { fr: "Barcelone", es: "Barcelona" },
+        duration: "~55 min (avion) / Ferry",
+        airlines: "Vueling, Iberia, Ryanair · Baleària / Trasmed",
+        fr: {
+          title: "Depuis Barcelone (BCN) → Minorque (MAH)",
+          direct: "En avion (~55 min) : De nombreux vols directs quotidiens toute l'année avec Vueling, Iberia et Ryanair.",
+          connecting: "En bateau (Ferry) : Traversées depuis le port de Barcelone vers Maó ou Ciutadella avec Baleària ou Trasmed (3h30 en ferry rapide ou traversée de nuit avec voiture).",
+          tip: "Conseil : C'est le hub idéal si vous venez d'une autre ville avec escale."
+        },
+        es: {
+          title: "Desde Barcelona (BCN) → Menorca (MAH)",
+          direct: "En avión (~55 min): Múltiples vuelos directos diarios todo el año con Vueling, Iberia y Ryanair.",
+          connecting: "En barco (Ferry): Travesías desde el puerto de Barcelona a Maó o Ciutadella con Baleària o Trasmed (3h30 en fast ferry o travesía nocturna con coche).",
+          tip: "Consejo: El punto de conexión perfecto si viajáis con escala desde otras ciudades."
+        }
+      },
+      milan: {
+        name: { fr: "Milan", es: "Milán" },
+        duration: "~1h35",
+        airlines: "EasyJet, Neos, Ryanair",
+        fr: {
+          title: "Depuis Milan (MXP / BGY) → Minorque (MAH)",
+          direct: "Vols directs saisonniers en 1h35 depuis Milan Malpensa (EasyJet, Neos) et Milan Bergame (Ryanair) en septembre.",
+          connecting: "Alternative : Escale via Barcelone avec Vueling ou Ryanair.",
+          tip: "Conseil : Plusieurs rotations par semaine fin septembre."
+        },
+        es: {
+          title: "Desde Milán (MXP / BGY) → Menorca (MAH)",
+          direct: "Vuelos directos de temporada en 1h35 desde Milán Malpensa (EasyJet, Neos) y Milán Bérgamo (Ryanair) en septiembre.",
+          connecting: "Alternativa: Escala vía Barcelona con Vueling o Ryanair.",
+          tip: "Consejo: Varias frecuencias semanales a finales de septiembre."
+        }
+      }
+    };
+
+    /* ------------------------------------------------------------------- */
+    /* 3. DONNÉES : HÔTELS À MAÓ ET ENVIRONS (INCLUANT BINIARROCA)         */
+    /* ------------------------------------------------------------------- */
+    const hotelsData = [
+      {
+        name: "Agroturismo Biniarroca",
+        area: "Sant Lluís (10 min de Maó)",
+        price: "€€€€",
+        style: { fr: "Agrotourisme de charme & Jardins", es: "Agroturismo con encanto y jardines" },
+        desc: {
+          fr: "Ancienne demeure du XVIIIe siècle nichée dans un parc fleuri avec deux piscines et un restaurant raffiné. Un havre de paix champêtre à quelques minutes de Maó.",
+          es: "Antigua casa señorial del siglo XVIII rodeada de jardines exuberantes, dos piscinas y restaurante. Un remanso de paz campestre a pocos minutos de Maó."
+        },
+        url: "https://www.biniarroca.com"
+      },
+      {
+        name: "Cristine Bedfor Guest House",
+        area: "Centre historique de Maó",
+        price: "€€€€",
+        style: { fr: "Maison d'hôtes chic & Jardin secret", es: "Casa de huéspedes chic y jardín" },
+        desc: {
+          fr: "Sublime maison de maître décorée par Lorenzo Castillo, avec un jardin méditerranéen caché et une atmosphère élégante de maison de famille.",
+          es: "Sublime casa señorial decorada por Lorenzo Castillo, con un jardín mediterráneo escondido y ambiente de casa familiar."
+        },
+        url: "https://cristinebedfor.com"
+      },
+      {
+        name: "Jardí de Ses Bruixes Boutique Hotel",
+        area: "Centre de Maó",
+        price: "€€€",
+        style: { fr: "Boutique-hôtel romantique & Spa", es: "Hotel boutique romántico y Spa" },
+        desc: {
+          fr: "Demeure moderniste rénovée avec goût, patio arboré pour le petit-déjeuner, spa intimiste et emplacement central à deux pas de l'Església del Carme.",
+          es: "Casa modernista restaurada con mucho gusto, patio ajardinado, spa íntimo y ubicación céntrica junto a la Església del Carme."
+        },
+        url: "https://www.hotelsesbruixes.com"
+      },
+      {
+        name: "Can Alberti 1740 Boutique Hotel",
+        area: "Centre de Maó",
+        price: "€€€",
+        style: { fr: "Palais historique & Galerie d'art", es: "Palacio histórico y galería de arte" },
+        desc: {
+          fr: "Ancien palais familial du XVIIIe siècle alliant patrimoine minorquin, art contemporain et terrasse panoramique sur les toits de Maó.",
+          es: "Antiguo palacio familiar del siglo XVIII que combina patrimonio menorquín, arte contemporáneo y azotea con vistas."
+        },
+        url: "https://www.hotelcanalberti.com"
+      },
+      {
+        name: "Artiem Capri",
+        area: "Centre de Maó",
+        price: "€€",
+        style: { fr: "Contemporain & Spa sur le toit", es: "Contemporáneo y Spa en la azotea" },
+        desc: {
+          fr: "Hôtel moderne et confortable à 5 minutes à pied du port et de l'église. Piscine et spa panoramique au dernier étage.",
+          es: "Hotel moderno y cómodo a 5 minutos a pie del puerto y de la iglesia. Piscina y spa panorámico en la última planta."
+        },
+        url: "https://www.artiemhotels.com/es/menorca/artiem-capri"
+      },
+      {
+        name: "Catalonia Mirador des Port",
+        area: "Surplombant le Port de Maó",
+        price: "€€",
+        style: { fr: "Vue port & Piscine extérieure", es: "Vistas al puerto y piscina" },
+        desc: {
+          fr: "Très belle vue dégagée sur le port de Maó, grande piscine extérieure entourée de jardins et excellent rapport qualité-prix.",
+          es: "Preciosas vistas despejadas al puerto de Maó, amplia piscina exterior con jardín y excelente relación calidad-precio."
+        },
+        url: "https://www.cataloniahotels.com"
+      },
+      {
+        name: "Hostal Jume & Appartements Es Castell",
+        area: "Maó / Es Castell",
+        price: "€",
+        style: { fr: "Simple, central & économique", es: "Sencillo, céntrico y económico" },
+        desc: {
+          fr: "Chambres propres et accueillantes en plein cœur de Maó (Hostal Jume) ou petits appartements à partager près du port d'Es Castell.",
+          es: "Habitaciones limpias y acogedoras en pleno centro de Maó (Hostal Jume) o apartamentos para compartir junto al puerto de Es Castell."
+        },
+        url: "https://www.hostaljume.com"
+      }
+    ];
+
+    /* ------------------------------------------------------------------- */
+    /* 4. DONNÉES : DÉCOUVRIR MINORQUE (EST + EL NÁUTICO + BINIFADET)      */
+    /* ------------------------------------------------------------------- */
+    let placesData = [
+      {
+        cat: "restaurant",
+        name: "El Náutico",
+        area: "Port de Maó",
+        price: "€€",
+        desc: {
+          fr: "Institution conviviale sur le port de Maó : poissons frais du jour, fruits de mer, riz et tapas face aux bateaux.",
+          es: "Clásico imprescindible en el puerto de Maó: pescado fresco del día, marisco, arroces y tapas frente a los barcos."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Restaurante+El+Nautico+Moll+de+Llevant+Mao+Menorca"
+      },
+      {
+        cat: "restaurant",
+        name: "Bodegas Binifadet",
+        area: "Sant Lluís (10 min de Maó)",
+        price: "€€€",
+        desc: {
+          fr: "Domaine viticole emblématique de Minorque. Dégustation de leurs cuvées et déjeuner ou dîner raffiné sous une tonnelle au milieu des vignes.",
+          es: "Bodega emblemática de Menorca. Cata de sus vinos y comida o cena bajo una pérgola rodeada de viñedos."
+        },
+        url: "https://www.binifadet.com"
+      },
+      {
+        cat: "restaurant",
+        name: "Sa Pedrera d'es Pujol",
+        area: "Torret / Sant Lluís",
+        price: "€€€€",
+        desc: {
+          fr: "Table gastronomique minorquine installée dans une ancienne carrière de pierre de marés. Une expérience culinaire d'exception.",
+          es: "Alta cocina menorquina en una antigua cantera de piedra de marés. Una experiencia gastronómica inolvidable."
+        },
+        url: "https://www.sapedreradespujol.com"
+      },
+      {
+        cat: "restaurant",
+        name: "Mercat des Peix & Bar Imperi",
+        area: "Centre de Maó",
+        price: "€",
+        desc: {
+          fr: "L'ambiance authentique de Maó : tapas à l'ardoise au marché aux poissons le midi ou vermouth et pinchos sur la place chez Imperi.",
+          es: "El ambiente más auténtico de Maó: tapas recién hechas en el mercado de pescado o vermut en el mítico Bar Imperi."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Mercat+des+Peix+Mao+Menorca"
+      },
+      {
+        cat: "restaurant",
+        name: "Bucaneros Binibeca",
+        area: "Binibeca Vell",
+        price: "€€",
+        desc: {
+          fr: "Chiringuito mythique posé directement sur les rochers face à l'eau turquoise. Idéal pour un déjeuner simple au soleil.",
+          es: "Chiringuito mítico sobre las rocas frente al agua turquesa. Ideal para comer al sol junto al mar."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Los+Bucaneros+Binibeca+Menorca"
+      },
+      {
+        cat: "beach",
+        name: "Cala Mesquida",
+        area: "Côte Nord-Est (15 min de Maó)",
+        price: "",
+        desc: {
+          fr: "Grande crique sauvage de sable fin bordée de dunes et dominée par une ancienne tour de guet, très appréciée des Minorquins.",
+          es: "Gran cala virgen de arena fina rodeada de dunas y vigilada por una antigua torre de defensa."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Cala+Mesquida+Mao+Menorca"
+      },
+      {
+        cat: "beach",
+        name: "Cala Presili & Phare de Favàritx",
+        area: "Parc naturel s'Albufera (25 min)",
+        price: "",
+        desc: {
+          fr: "Paysage lunaire d'ardoise noire autour du phare de Favàritx menant à deux criques vierges aux eaux cristallines.",
+          es: "Paisaje lunar de pizarra negra alrededor del faro de Favàritx que conduce a dos calas vírgenes de aguas cristalinas."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Cala+Presili+Menorca"
+      },
+      {
+        cat: "beach",
+        name: "Cala Rafalet & Binibeca Vell",
+        area: "Côte Sud-Est (15 min de Maó)",
+        price: "",
+        desc: {
+          fr: "Crique étroite encaissée dans les falaises ombragées de pins, suivie d'une balade dans les ruelles blanches du village de pêcheurs de Binibeca.",
+          es: "Cala estrecha entre acantilados y pinos, seguida de un paseo por las callejuelas blancas del pueblo de pescadores de Binibeca."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Binibeca+Vell+Menorca"
+      },
+      {
+        cat: "activity",
+        name: "Camí de Cavalls (Es Grau → Favàritx)",
+        area: "Côte Est",
+        price: "",
+        desc: {
+          fr: "L'un des plus beaux tronçons du sentier côtier historique de Minorque, entre lagunes protégées, pinèdes et criques désertes.",
+          es: "Uno de los tramos más bonitos del sendero histórico de Menorca, entre lagunas protegidas, pinares y calas vírgenes."
+        },
+        url: "https://www.google.com/maps/search/?api=1&query=Es+Grau+Menorca"
+      },
+      {
+        cat: "activity",
+        name: "Distillerie Gin Xoriguer & Port de Maó",
+        area: "Port de Maó",
+        price: "",
+        desc: {
+          fr: "Flânerie le long du deuxième plus grand port naturel du monde, dégustation de Pomada (gin local & citron) et promenade en bateau.",
+          es: "Paseo por el segundo puerto natural más grande del mundo, cata de Pomada en la destilería Xoriguer y paseo en barco."
+        },
+        url: "https://www.xoriguer.es"
+      }
+    ];
+
+    /* ------------------------------------------------------------------- */
+    /* 5. FONCTIONS DE RENDU ET D'INTERACTION                              */
+    /* ------------------------------------------------------------------- */
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      const btnFr = document.getElementById('btn-lang-fr');
+      const btnEs = document.getElementById('btn-lang-es');
+      if (lang === 'fr') {
+        btnFr.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all bg-burgundy text-cream-100";
+        btnEs.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all text-burgundy hover:bg-burgundy/10";
+      } else {
+        btnEs.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all bg-burgundy text-cream-100";
+        btnFr.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all text-burgundy hover:bg-burgundy/10";
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[lang] && i18n[lang][key]) {
+          el.textContent = i18n[lang][key];
+        }
+      });
+
+      renderCityTabs();
+      renderCityDetail();
+      renderHotels();
+      renderPlaces();
+    }
+
+    // Onglets villes Comment Venir
+    function renderCityTabs() {
+      const container = document.getElementById('city-tabs');
+      container.innerHTML = Object.keys(travelCities).map(key => {
+        const city = travelCities[key];
+        const isActive = key === selectedCity;
+        return `
+          <button onclick="selectCity('${key}')" class="px-4 py-2 rounded-full font-sans text-xs uppercase tracking-wider transition-all border ${
+            isActive
+              ? 'bg-burgundy text-cream-100 border-burgundy shadow-sm'
+              : 'bg-cream-50 text-burgundy border-burgundy/25 hover:bg-burgundy/10'
+          }">
+            ${city.name[currentLang]}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCity(key) {
+      selectedCity = key;
+      renderCityTabs();
+      renderCityDetail();
+    }
+
+    function renderCityDetail() {
+      const city = travelCities[selectedCity];
+      const info = city[currentLang];
+      const card = document.getElementById('city-detail-card');
+      card.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b border-burgundy/15">
+          <h3 class="font-serif text-2xl sm:text-3xl text-burgundy font-semibold">${info.title}</h3>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sage-light text-sage-dark font-sans text-xs font-medium self-start sm:self-auto">
+            <i data-lucide="plane" class="w-3.5 h-3.5"></i> ${city.duration}
+          </span>
+        </div>
+        <div class="space-y-4 font-serif text-lg text-stone-800 leading-relaxed">
+          <p><strong class="text-burgundy font-sans text-xs uppercase tracking-wider mr-2">${currentLang === 'fr' ? 'Vols directs :' : 'Vuelos directos:'}</strong> ${info.direct}</p>
+          <p><strong class="text-burgundy font-sans text-xs uppercase tracking-wider mr-2">${currentLang === 'fr' ? 'Alternatives :' : 'Alternativas:'}</strong> ${info.connecting}</p>
+          <div class="p-3.5 rounded-xl bg-cream-100 border border-burgundy/10 font-sans text-xs text-stone-700 flex items-center gap-2.5">
+            <i data-lucide="sparkles" class="w-4 h-4 text-burgundy shrink-0"></i>
+            <span>${info.tip} (${city.airlines})</span>
+          </div>
+        </div>
+      `;
+      lucide.createIcons();
+    }
+
+    // Rendu et filtrage des Hôtels
+    function filterHotels(budget) {
+      currentHotelFilter = budget;
+      document.querySelectorAll('.hotel-filter-btn').forEach(btn => {
+        const active = btn.getAttribute('data-filter') === budget;
+        btn.className = active
+          ? "hotel-filter-btn active px-4 py-2 rounded-full border border-burgundy bg-burgundy text-cream-100 transition-all"
+          : "hotel-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all";
+      });
+      renderHotels();
+    }
+
+    function renderHotels() {
+      const grid = document.getElementById('hotels-grid');
+      const filtered = currentHotelFilter === 'all'
+        ? hotelsData
+        : hotelsData.filter(h => h.price === currentHotelFilter);
+
+      grid.innerHTML = filtered.map(h => `
+        <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-6 shadow-sm flex flex-col justify-between hover:border-burgundy/45 transition-all">
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <span class="font-sans text-[11px] uppercase tracking-wider text-sage-dark font-medium">${h.style[currentLang]}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-burgundy/10 text-burgundy font-sans text-xs font-semibold shrink-0">${h.price}</span>
+            </div>
+            <h3 class="font-serif text-2xl text-burgundy font-semibold mb-1">${h.name}</h3>
+            <p class="font-sans text-xs text-stone-500 mb-3 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3 h-3 text-burgundy"></i> ${h.area}
+            </p>
+            <p class="font-serif text-lg text-stone-700 leading-relaxed mb-5">${h.desc[currentLang]}</p>
+          </div>
+          <div class="pt-3 border-t border-burgundy/10">
+            <a href="${h.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-sans text-xs uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium">
+              <span>${currentLang === 'fr' ? 'Découvrir l’hôtel' : 'Ver alojamiento'}</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    // Rendu et filtrage Découvrir Minorque
+    function filterPlaces(cat) {
+      currentPlaceFilter = cat;
+      document.querySelectorAll('.place-filter-btn').forEach(btn => {
+        const active = btn.getAttribute('data-cat') === cat;
+        btn.className = active
+          ? "place-filter-btn active px-4 py-2 rounded-full border border-burgundy bg-burgundy text-cream-100 transition-all"
+          : "place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all";
+      });
+      renderPlaces();
+    }
+
+    function renderPlaces() {
+      const grid = document.getElementById('places-grid');
+      const filtered = currentPlaceFilter === 'all'
+        ? placesData
+        : placesData.filter(p => p.cat === currentPlaceFilter);
+
+      const catLabels = {
+        beach: { fr: "Plage / Crique", es: "Playa / Cala" },
+        activity: { fr: "Activité", es: "Actividad" },
+        restaurant: { fr: "Restaurant", es: "Restaurante" }
+      };
+
+      grid.innerHTML = filtered.map(p => `
+        <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-6 shadow-sm flex flex-col justify-between hover:border-burgundy/45 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-sage-light text-sage-dark font-sans text-[10px] uppercase tracking-widest font-medium">
+                ${catLabels[p.cat][currentLang]}
+              </span>
+              ${p.price ? `<span class="font-sans text-xs font-semibold text-burgundy">${p.price}</span>` : ''}
+            </div>
+            <h3 class="font-serif text-2xl text-burgundy font-semibold mb-1">${p.name}</h3>
+            <p class="font-sans text-xs text-stone-500 mb-3">${p.area}</p>
+            <p class="font-serif text-lg text-stone-700 leading-relaxed mb-5">${p.desc[currentLang]}</p>
+          </div>
+          <div class="pt-3 border-t border-burgundy/10">
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-sans text-xs uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium">
+              <span>${currentLang === 'fr' ? 'Voir le lieu' : 'Ver lugar'}</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    // Modale ajout d'adresse
+    function toggleAddPlaceModal() {
+      const modal = document.getElementById('add-place-modal');
+      modal.classList.toggle('hidden');
+      modal.classList.toggle('flex');
+    }
+
+    function handleAddPlace(e) {
+      e.preventDefault();
+      const cat = document.getElementById('new-place-cat').value;
+      const name = document.getElementById('new-place-name').value.trim();
+      const area = document.getElementById('new-place-area').value.trim() || "Menorca";
+      const price = document.getElementById('new-place-price').value;
+      const desc = document.getElementById('new-place-desc').value.trim();
+      const url = document.getElementById('new-place-url').value.trim() || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name + ' Menorca')}`;
+
+      placesData.unshift({
+        cat,
+        name,
+        area,
+        price,
+        desc: { fr: desc, es: desc },
+        url
+      });
+
+      e.target.reset();
+      toggleAddPlaceModal();
+      renderPlaces();
+      showToast(currentLang === 'fr' ? "Adresse ajoutée au guide !" : "¡Dirección añadida a la guía!");
+    }
+
+    // Soumission RSVP
+const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbzGeVNDBuliBWpy559EW-RNcERfY_d6uU_okoNKWpcaN_Em955DZJmcGEQjgR-RDcq18w/exec";
+
+    async function handleRsvpSubmit(e) {
+      e.preventDefault();
+
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = currentLang === 'fr' ? "Envoi en cours..." : "Enviando...";
+
+      const firstName = document.getElementById('rsvp-firstname').value.trim();
+      const lastName = document.getElementById('rsvp-lastname').value.trim();
+      const address = document.getElementById('rsvp-address').value.trim();
+      const phone = document.getElementById('rsvp-phone').value.trim();
+      const attending = document.querySelector('input[name="attending"]:checked').value;
+      const friday = document.getElementById('rsvp-friday').checked;
+      const brunch = document.getElementById('rsvp-brunch').checked;
+      const adults = document.getElementById('rsvp-adults').value;
+      const children = document.getElementById('rsvp-children').value;
+      const babysitter = document.getElementById('rsvp-babysitter').value;
+      const shuttle = document.getElementById('rsvp-shuttle').value;
+      const diet = document.getElementById('rsvp-diet').value.trim();
+      const song = document.getElementById('rsvp-song').value.trim();
+      const message = document.getElementById('rsvp-message').value.trim();
+
+      const payload = {
+        firstName,
+        lastName,
+        address,
+        phone,
+        attending: attending === 'yes' ? 'Oui' : 'Non',
+        friday: friday ? 'Oui' : 'Non',
+        brunch: brunch ? 'Oui' : 'Non',
+        adults,
+        children,
+        babysitter: babysitter === 'yes' ? 'Oui' : 'Non',
+        shuttle,
+        diet,
+        song,
+        message
+      };
+
+      try {
+        await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: {
+            "Content-Type": "text/plain;charset=utf-8"
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const summaryEl = document.getElementById('rsvp-summary-text');
+        if (currentLang === 'fr') {
+          if (attending === 'yes') {
+            summaryEl.innerHTML = `Votre réponse pour <strong>${firstName} ${lastName}</strong> a bien été enregistrée.<br/>` +
+              `Vendredi soir : <strong>${friday ? 'Oui' : 'Non'}</strong> · Brunch dimanche : <strong>${brunch ? 'Oui' : 'Non'}</strong> · Babysitter soirée : <strong>${babysitter === 'yes' ? 'Oui' : 'Non'}</strong>.<br/>` +
+              `Nous avons hâte de vous retrouver à Maó !`;
+          } else {
+            summaryEl.innerHTML = `Nous avons bien noté votre réponse, <strong>${firstName} ${lastName}</strong>. Vous nous manquerez beaucoup à Minorque !`;
+          }
+        } else {
+          if (attending === 'yes') {
+            summaryEl.innerHTML = `Vuestra confirmación para <strong>${firstName} ${lastName}</strong> ha quedado registrada.<br/>` +
+              `Viernes noche: <strong>${friday ? 'Sí' : 'No'}</strong> · Brunch domingo: <strong>${brunch ? 'Sí' : 'No'}</strong> · Canguro fiesta: <strong>${babysitter === 'yes' ? 'Sí' : 'No'}</strong>.<br/>` +
+              `¡Qué alegría celebrarlo juntos en Maó!`;
+          } else {
+            summaryEl.innerHTML = `Hemos registrado vuestra respuesta, <strong>${firstName} ${lastName}</strong>. ¡Os echaremos mucho de menos en Menorca!`;
+          }
+        }
+
+        const formEl = document.getElementById('rsvp-form');
+        const confirmEl = document.getElementById('rsvp-confirmation');
+
+        formEl.classList.add('hidden');
+        confirmEl.classList.remove('hidden');
+
+        // Recadre l'écran sur le message "Merci infiniment" après masquage du formulaire
+        requestAnimationFrame(() => {
+          confirmEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+
+      } catch (error) {
+        showToast(currentLang === 'fr'
+          ? "Erreur lors de l'envoi. Vérifiez votre connexion et réessayez."
+          : "Error al enviar. Comprueba tu conexión e inténtalo de nuevo.");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+      }
+    }
+
+    function resetRsvpForm() {
+      document.getElementById('rsvp-confirmation').classList.add('hidden');
+      document.getElementById('rsvp-form').classList.remove('hidden');
+    }
+
+    // Animation d'apparition au scroll
+    function initScrollObserver() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    }
+
+    // Initialisation au chargement
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCityTabs();
+      renderCityDetail();
+      renderHotels();
+      renderPlaces();
+      lucide.createIcons();
+      initScrollObserver();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[build]
+  publish = "."
+  edge_functions = "netlify/edge-functions"
+
+# Redeployed on 2026-12-03 to apply the updated site password.
