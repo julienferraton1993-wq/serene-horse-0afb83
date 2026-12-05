@@ -69,6 +69,7 @@
     /* Double filet élégant style papeterie */
     .stationery-frame {
       position: relative;
+      isolation: isolate;
       box-shadow: 0 20px 50px -15px rgba(74, 14, 23, 0.18);
     }
     .stationery-frame::after {
@@ -80,17 +81,19 @@
       border-radius: inherit;
     }
 
-    /* Style bande Photomaton vintage */
+    /* Fusion uniforme de la miniature florale avec l'arrière-plan du cadre */
+    .floral-thumbnail {
+      mix-blend-mode: multiply;
+      filter: contrast(1.05);
+      background: transparent;
+    }
+
+    /* Style bande Photomaton vintage (fixe et statique) */
     .photobooth-strip {
       background: #FDFBF8;
       padding: 14px 14px 26px 14px;
       border: 1px solid #E5DDD0;
       box-shadow: 0 12px 28px -8px rgba(46, 36, 33, 0.14);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-    }
-    .photobooth-strip:hover {
-      transform: translateY(-6px) rotate(0deg) !important;
-      box-shadow: 0 20px 38px -10px rgba(74, 14, 23, 0.22);
     }
 
     /* Animation douce au défilement */
@@ -177,21 +180,21 @@
         class="w-full h-full object-cover object-center brightness-[0.58] contrast-[0.95] transition-all duration-700"
       />
       <!-- Voile feutré profond pour tamiser l'image et sublimer le faire-part -->
-      <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(30, 14, 16, 0.56) 0%, rgba(30, 14, 16, 0.48) 50%, rgba(30, 14, 16, 0.62) 100%);"></div>
+      <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(30, 14, 16, 0.18) 0%, rgba(30, 14, 16, 0.12) 50%, rgba(30, 14, 16, 0.22) 100%);"></div>
     </div>
 
     <!-- Encadré central chic style faire-part (sans sceau CJ ni compte à rebours) -->
     <div class="relative z-10 w-full max-w-xl mx-auto">
-      <div class="stationery-frame bg-cream-100/95 backdrop-blur-md rounded-2xl px-7 py-12 sm:px-14 sm:py-16 text-center border border-burgundy/25">
+      <div class="stationery-frame bg-[#FAF7F2] rounded-2xl px-7 py-12 sm:px-14 sm:py-16 text-center border border-burgundy/25">
         
-        <!-- Petit ornement floral arum bordeaux délicat -->
+        <!-- Photo miniature des 2 fleurs (fichier attendu : images/fleurs.png) -->
         <div class="flex justify-center mb-4">
-          <svg class="w-10 h-12 text-burgundy" viewBox="0 0 60 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M30 68C30 52 29 38 30 26" stroke="#6E7D63" stroke-width="1.4" stroke-linecap="round"/>
-            <path d="M30 33C20 31 15 20 22 10C26 4 33 3 38 8C44 14 40 27 30 33Z" fill="#6B1D24" fill-opacity="0.9"/>
-            <path d="M29 24C29 18 30 14 31 12" stroke="#F4EDE3" stroke-width="1.6" stroke-linecap="round"/>
-            <path d="M22 10C25 14 31 15 38 8" stroke="#4A0E17" stroke-width="0.9" stroke-linecap="round"/>
-          </svg>
+          <img
+            src="images/fleurs.png"
+            onerror="this.onerror=null; this.src='https://placehold.co/160x260/FAF7F2/6B1D24?text=images%2Ffleurs.png';"
+            alt="Arums bordeaux"
+            class="floral-thumbnail h-24 sm:h-28 w-auto object-contain select-none"
+          />
         </div>
 
         <p data-i18n="hero_families" class="font-sans text-[11px] uppercase tracking-[0.25em] text-sage-dark font-medium mb-2">
@@ -346,18 +349,18 @@
                   </div>
                 </div>
 
-                <!-- 20h00 Dîner -->
+                <!-- 20h30 Dîner -->
                 <div class="py-2.5 grid grid-cols-[88px_1fr] items-center gap-3">
-                  <span class="font-serif italic text-lg sm:text-xl font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25">20h00</span>
+                  <span class="font-serif italic text-lg sm:text-xl font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25">20h30</span>
                   <div>
                     <p data-i18n="sat_dinner" class="font-serif text-lg font-medium text-stone-900 leading-tight">Dîner sous les étoiles</p>
                     <p data-i18n="sat_dinner_sub" class="font-sans text-[10px] uppercase tracking-widest text-sage-dark mt-0.5">Cour d’honneur</p>
                   </div>
                 </div>
 
-                <!-- 22h00 - 04h00 Soirée -->
+                <!-- 22h30 - 04h00 Soirée -->
                 <div class="py-2.5 last:pb-0 grid grid-cols-[88px_1fr] items-center gap-3">
-                  <span class="font-serif italic text-base sm:text-lg font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25 whitespace-nowrap">22h – 04h</span>
+                  <span class="font-serif italic text-base sm:text-lg font-semibold text-burgundy text-right pr-3 border-r border-burgundy/25 whitespace-nowrap">22h30 – 04h</span>
                   <div>
                     <p data-i18n="sat_party" class="font-serif text-lg font-medium text-stone-900 leading-tight">Soirée dansante</p>
                     <p data-i18n="sat_party_sub" class="font-sans text-[10px] uppercase tracking-widest text-sage-dark mt-0.5">Musique &amp; festivités</p>
@@ -373,13 +376,13 @@
       <!-- DIMANCHE -->
       <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-7 sm:p-8 shadow-sm flex flex-col justify-between fade-up">
         <div>
-          <!-- Photo fixe Dimanche Brunch : images/dimanche-brunch.jpg -->
+          <!-- Photo fixe Dimanche Brunch : images/dimanche-brunch.jpg (cadrée vers le bas pour voir la table) -->
           <div class="mb-5 aspect-[16/10] rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60">
             <img
               src="images/dimanche-brunch.jpg"
               onerror="this.onerror=null; this.src='https://placehold.co/800x500/F4EDE3/6B1D24?text=images%2Fdimanche-brunch.jpg';"
               alt="Brunch du lendemain - Casa Son Tranquil"
-              class="w-full h-full object-cover"
+              class="w-full h-full object-cover object-[50%_80%]"
             />
           </div>
 
@@ -697,19 +700,28 @@
   <!-- 6. LISTE DE MARIAGE (MILLE MERCIS MARIAGE)                            -->
   <!-- ===================================================================== -->
   <section id="liste" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto text-center fade-up">
-    <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-8 sm:p-14 shadow-sm relative overflow-hidden">
-      <!-- Ornement arum subtil -->
-      <svg class="w-14 h-16 mx-auto mb-4 text-burgundy" viewBox="0 0 60 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M30 68C30 52 29 38 30 26" stroke="#6E7D63" stroke-width="1.4" stroke-linecap="round"/>
-        <path d="M30 33C20 31 15 20 22 10C26 4 33 3 38 8C44 14 40 27 30 33Z" fill="#6B1D24" fill-opacity="0.9"/>
-        <path d="M29 24C29 18 30 14 31 12" stroke="#F4EDE3" stroke-width="1.6" stroke-linecap="round"/>
-      </svg>
+    <div class="bg-[#FDFBF8] border border-burgundy/20 rounded-2xl p-8 sm:p-14 shadow-sm relative overflow-hidden" style="isolation: isolate;">
+      <!-- Photo miniature des 2 fleurs (fichier attendu : images/fleurs.png) -->
+      <img
+        src="images/fleurs.png"
+        onerror="this.onerror=null; this.src='https://placehold.co/160x260/FDFBF8/6B1D24?text=images%2Ffleurs.png';"
+        alt="Arums bordeaux"
+        class="floral-thumbnail h-24 sm:h-28 w-auto mx-auto mb-4 object-contain select-none"
+      />
 
       <span data-i18n="reg_kicker" class="font-sans text-xs uppercase tracking-[0.25em] text-sage-dark font-medium">Votre présence est notre plus beau cadeau</span>
       <h2 data-i18n="reg_title" class="font-script text-5xl sm:text-6xl text-burgundy mt-2 mb-4">Liste de Mariage</h2>
-      <p data-i18n="reg_desc" class="font-serif text-xl text-stone-700 max-w-xl mx-auto leading-relaxed mb-8">
+      <p data-i18n="reg_desc" class="font-serif text-xl text-stone-700 max-w-xl mx-auto leading-relaxed mb-6">
         Votre venue jusqu'à Minorque pour célébrer notre union est déjà le plus précieux des présents. Si vous souhaitez toutefois nous gâter et contribuer à notre voyage de noces, vous pouvez consulter notre liste en ligne :
       </p>
+
+      <!-- Note affichée uniquement lorsque le site est en espagnol -->
+      <div id="reg-es-translate-note" class="hidden max-w-xl mx-auto mb-8 px-4 py-3.5 rounded-xl bg-sage-light/80 border border-sage/30 font-sans text-xs text-stone-700 leading-relaxed flex items-start gap-2.5 text-left">
+        <i data-lucide="languages" class="w-4 h-4 text-sage-dark shrink-0 mt-0.5"></i>
+        <p data-i18n="reg_es_translate_note">
+          Podéis utilizar la función de traducción de vuestro navegador web para traducir la lista de boda al español.
+        </p>
+      </div>
 
       <a id="mille-mercis-link" href="https://www.millemercismariage.com/carlaetjulien/liste.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-burgundy text-cream-100 font-sans text-xs uppercase tracking-[0.2em] hover:bg-burgundy-dark transition-all shadow-md">
         <i data-lucide="gift" class="w-4 h-4"></i>
@@ -745,7 +757,7 @@
   </section>
 
 <!-- ===================================================================== -->
-  <!-- 8. GALERIE PHOTOMATON DE CARLA & JULIEN (AFFICHAGE STATIQUE PERMANENT)-->
+  <!-- 8. GALERIE PHOTOMATON DE CARLA & JULIEN (AFFICHAGE FIXE PERMANENT)    -->
   <!-- ===================================================================== -->
   <section id="photomaton" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
     <div class="text-center max-w-2xl mx-auto mb-12">
@@ -756,11 +768,11 @@
       </p>
     </div>
 
-    <!-- Deux bandes Photomaton vintage statiques et affichées en permanence -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-3xl mx-auto pt-2">
+    <!-- Trois bandes Photomaton vintage fixes et affichées en permanence -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10 max-w-5xl mx-auto pt-2">
       
       <!-- Bande 1 -->
-      <div class="photobooth-strip rounded-sm -rotate-1 max-w-sm mx-auto w-full">
+      <div class="photobooth-strip rounded-sm max-w-sm mx-auto w-full">
         <div class="space-y-3">
           <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
             <img
@@ -792,12 +804,12 @@
         </div>
         <div class="pt-4 text-center">
           <p class="font-script text-3xl text-burgundy">Carla &amp; Julien</p>
-          <p class="font-sans text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-0.5">Paris · Menorca</p>
+          <p class="font-sans text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-0.5">Barcelone · Paris</p>
         </div>
       </div>
 
       <!-- Bande 2 -->
-      <div class="photobooth-strip rounded-sm rotate-1 max-w-sm mx-auto w-full">
+      <div class="photobooth-strip rounded-sm max-w-sm mx-auto w-full">
         <div class="space-y-3">
           <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
             <img
@@ -805,16 +817,16 @@
               loading="eager"
               decoding="sync"
               alt="Carla & Julien — Photomaton 4"
-              class="w-full h-full object-cover grayscale contrast-110 block"
+              class="w-full h-full object-cover object-[50%_20%] grayscale contrast-110 block"
             />
           </div>
-          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+          <div class="aspect-[16/10] overflow-hidden bg-cream-200/70">
             <img
               src="./images/photomaton-5.jpg"
               loading="eager"
               decoding="sync"
               alt="Carla & Julien — Photomaton 5"
-              class="w-full h-full object-cover grayscale contrast-110 block"
+              class="w-full h-full object-cover object-[50%_15%] grayscale contrast-110 block"
             />
           </div>
           <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
@@ -830,6 +842,43 @@
         <div class="pt-4 text-center">
           <p class="font-script text-3xl text-burgundy">25 · 09 · 2027</p>
           <p class="font-sans text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-0.5">Maó, Illes Balears</p>
+        </div>
+      </div>
+
+      <!-- Bande 3 -->
+      <div class="photobooth-strip rounded-sm max-w-sm mx-auto w-full">
+        <div class="space-y-3">
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-7.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 7"
+              class="w-full h-full object-cover sepia-[0.1] contrast-105 block"
+            />
+          </div>
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-8.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 8"
+              class="w-full h-full object-cover sepia-[0.1] contrast-105 block"
+            />
+          </div>
+          <div class="aspect-[4/3] overflow-hidden bg-cream-200/70">
+            <img
+              src="./images/photomaton-9.jpg"
+              loading="eager"
+              decoding="sync"
+              alt="Carla & Julien — Photomaton 9"
+              class="w-full h-full object-cover sepia-[0.1] contrast-105 block"
+            />
+          </div>
+        </div>
+        <div class="pt-4 text-center">
+          <p class="font-script text-3xl text-burgundy">Siempre juntos</p>
+          <p class="font-sans text-[10px] uppercase tracking-[0.25em] text-stone-500 mt-0.5">Menorca</p>
         </div>
       </div>
 
@@ -1008,6 +1057,7 @@
         reg_kicker: "Votre présence est notre plus beau cadeau",
         reg_title: "Liste de Mariage",
         reg_desc: "Votre venue jusqu'à Minorque pour célébrer notre union est déjà le plus précieux des présents. Si vous souhaitez toutefois nous gâter et contribuer à notre voyage de noces, vous pouvez consulter notre liste en ligne :",
+        reg_es_translate_note: "Podéis utilizar la función de traducción de vuestro navegador web para traducir la lista de boda al español.",
         reg_btn: "Accéder à notre liste Mille Mercis",
         disc_kicker: "Réserve de Biosphère",
         disc_title: "Découvrir Minorque",
@@ -1120,6 +1170,7 @@
         reg_kicker: "Vuestra presencia es nuestro mejor regalo",
         reg_title: "Lista de Boda",
         reg_desc: "Vuestro viaje hasta Menorca para acompañarnos en este día es ya el mayor regalo. Si aun así deseáis tener un detalle con nosotros para nuestra luna de miel, podéis consultar nuestra lista aquí:",
+        reg_es_translate_note: "Podéis utilizar la función de traducción de vuestro navegador web para traducir la lista de boda al español.",
         reg_btn: "Ir a nuestra lista Mille Mercis",
         disc_kicker: "Reserva de la Biosfera",
         disc_title: "Descubrir Menorca",
@@ -1509,6 +1560,11 @@
       } else {
         btnEs.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all bg-burgundy text-cream-100";
         btnFr.className = "px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full transition-all text-burgundy hover:bg-burgundy/10";
+      }
+
+      const regEsNote = document.getElementById('reg-es-translate-note');
+      if (regEsNote) {
+        regEsNote.classList.toggle('hidden', lang !== 'es');
       }
 
       document.querySelectorAll('[data-i18n]').forEach(el => {
