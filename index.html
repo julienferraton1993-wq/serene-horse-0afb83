@@ -242,8 +242,8 @@
           Carla &amp; Julien
         </h1>
 
-        <p data-i18n="hero_subtitle" class="font-sans text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-stone-600 font-medium mt-2.5">
-          25 Septembre 2027 · Maó, Menorca
+        <p data-i18n="hero_subtitle" class="font-sans text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-stone-600 font-medium mt-2.5 text-center">
+          25 SEPTEMBRE 2027<br />MAÓ, MENORCA
         </p>
 
         <div class="my-5 sm:my-6 flex items-center justify-center">
@@ -388,9 +388,9 @@
             <h3 data-i18n="sat_ceremony_title" class="font-serif text-2xl text-burgundy font-semibold mb-1.5 whitespace-nowrap">Cérémonie religieuse</h3>
             <p data-i18n="sat_ceremony_time" class="font-sans text-xs font-semibold text-stone-800 tracking-wider mb-3">À 16h00</p>
             <p data-i18n="sat_ceremony_desc" class="font-serif text-base text-stone-700 leading-relaxed mb-3.5">
-              C'est dans la joie et l'espérance que nous recevrons le sacrement de mariage en l'église del Carme, célébré par le Père Llorenç Sales Barber.
+              Le mariage sera célébré en l'église del Carme, par le Père Llorenç Sales Barber.
             </p>
-            <p class="font-serif text-lg font-medium text-stone-900">En l'Església del Carme</p>
+            <p class="font-serif text-lg font-medium text-stone-900">Església del Carme</p>
             <p class="font-sans text-xs text-stone-600 mt-1 mb-3">Plaça del Carme, 07701 Maó, Illes Balears</p>
             <a href="https://www.google.com/maps/search/?api=1&query=Esglesia+del+Carme+Placa+del+Carme+07701+Mao+Menorca" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[11px] font-sans uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium underline underline-offset-4">
               <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
@@ -449,7 +449,7 @@
           </p>
           <div class="pt-3 border-t border-burgundy/10">
             <p class="font-serif text-base font-medium text-stone-900 mb-1">Finca Son Tranquil</p>
-            <p class="font-sans text-xs text-stone-600 mb-2">62 Biniali, Sant Lluís / Maó, Menorca. Informations parking à suivre</p>
+            <p class="font-sans text-xs text-stone-600 mb-2">62 Biniali, Sant Lluís / Maó, Menorca.</p>
             <a href="https://maps.app.goo.gl/bThkuCqe4bnEW2L17" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[11px] font-sans uppercase tracking-wider text-burgundy hover:text-burgundy-dark font-medium underline underline-offset-4">
               <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
               <span data-i18n="open_maps">Voir sur Google Maps</span>
@@ -623,8 +623,8 @@
               <input type="text" id="rsvp-address" required placeholder="12 rue des Lilas, 75011 Paris" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm text-stone-900" />
             </div>
             <div>
-              <label for="rsvp-phone" data-i18n="rsvp_phone" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Téléphone / WhatsApp *</label>
-              <input type="tel" id="rsvp-phone" required placeholder="+33 6 12 34 56 78" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm text-stone-900" />
+              <label for="rsvp-phone" data-i18n="rsvp_phone" class="block font-sans text-xs uppercase tracking-wider text-stone-700 font-medium mb-2">Téléphone / WhatsApp</label>
+              <input type="tel" id="rsvp-phone" placeholder="+33 6 12 34 56 78" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-burgundy/25 focus:border-burgundy focus:outline-none font-sans text-sm text-stone-900" />
             </div>
           </div>
 
@@ -782,7 +782,7 @@
 
       <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10 font-sans text-xs fade-up">
         <button type="button" onclick="filterPlaces('all')" class="place-filter-btn active px-4 py-2 rounded-full border border-burgundy bg-burgundy text-cream-100 transition-all" data-cat="all" data-i18n="disc_all">Tout voir</button>
-        <button type="button" onclick="filterPlaces('beach')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="beach" data-i18n="disc_beaches">Plages &amp; Criques (Est)</button>
+        <button type="button" onclick="filterPlaces('beach')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="beach" data-i18n="disc_beaches">Plages &amp; Criques </button>
         <button type="button" onclick="filterPlaces('activity')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="activity" data-i18n="disc_activities">Activités &amp; Balades</button>
         <button type="button" onclick="filterPlaces('restaurant')" class="place-filter-btn px-4 py-2 rounded-full border border-burgundy/30 text-burgundy hover:bg-burgundy/10 transition-all" data-cat="restaurant" data-i18n="disc_restaurants">Restaurants &amp; Tables</button>
       </div>
@@ -1103,16 +1103,16 @@
       { num: "02", icon: "plane", question: { fr: "Allers-retours Paris – Barcelone ?", es: "¿Idas y vueltas París – Barcelona?" }, answer: { fr: "Suffisamment pour financer un avion Vueling.", es: "Suficientes para financiar un avión de Vueling." } },
       { num: "03", icon: "languages", question: { fr: "Langues parlées lors d'une dispute ?", es: "¿Idiomas hablados durante una discusión?" }, answer: { fr: "3 (français, espagnol et 'el' caractère catalan).", es: "3 (francés, español y el carácter catalán)." } },
       { num: "04", icon: "flower-2", question: { fr: "Avis divergents sur le choix des fleurs ?", es: "¿Opiniones distintas sobre la elección de las flores?" }, answer: { fr: "Zéro (Julien a dit \"oui, très bien\").", es: "Cero (Julien dijo \"sí, muy bien\")." } },
-      { num: "05", icon: "code-2", question: { fr: "Heures passées par Julien sur le code de ce site ?", es: "¿Horas de Julien en el código de esta web?" }, answer: { fr: "Plus que sur son vrai travail. (Les jaloux diront 'facile')", es: "Más que en su trabajo de verdad." } },
+      { num: "05", icon: "code-2", question: { fr: "Heures passées par Julien sur le code de ce site ?", es: "¿Horas que Julien ha pasado creando esta web?" }, answer: { fr: "Plus que sur son vrai travail. (Les jaloux diront 'facile')", es: "Más que en su trabajo." } },
       { num: "06", icon: "message-circle", question: { fr: "Pourcentage de chances que l’un des deux dise \"En fait à Barcelone...\" ou \"En fait à Paris...\" ?", es: "¿Probabilidad de que uno diga \"Pues en Barcelona...\" o \"Pues en París...\"?" }, answer: { fr: "99,8 %.", es: "99,8 %." } },
       { num: "07", icon: "clock", question: { fr: "Heure de début d’un dîner « vers 20h30 » ?", es: "¿Hora de inicio de una cena «sobre las 20:30»?" }, answer: { fr: "20h28 pour Julien (chaussures déjà mises), 21h42 pour Carla (une retouche maquillage + une nouvelle inspiration de tenue à la dernière minute)", es: "20:28 para Julien (zapatos ya puestos), 21:42 para Carla (un retoque de maquillaje + una nueva inspiración de conjunto a última hora)" } },
       { num: "08", icon: "thermometer", question: { fr: "Température ressentie à 19 °C dans l’appartement ?", es: "¿Temperatura percibida a 19 °C en el piso?" }, answer: { fr: "« Parfait pour dormir » pour Julien ; « On a besoin d’un plaid, d’un pull et d’un chauffage d’appoint » pour Carla.", es: "«Perfecto para dormir» para Julien; «Hace falta una mantita, un jersey y un calefactor» para Carla." } },
       { num: "09", icon: "activity", question: { fr: "Répartition de l’énergie ?", es: "¿Reparto de la energía?" }, answer: { fr: "Julien gère l’endurance longue distance et la régularité ; Carla gère les sprints explosifs, les changements de rythme et l’ambiance générale.", es: "Julien lleva la resistencia de larga distancia y la regularidad; Carla lleva los sprints explosivos, los cambios de ritmo y el ambiente general." } },
       { num: "10", icon: "repeat", question: { fr: "Fréquence à laquelle Carla range ce que Julien vient de poser « deux secondes » ?", es: "¿Frecuencia con la que Carla recoge lo que Julien acaba de dejar «dos segundos»?" }, answer: { fr: "Toutes les 14 minutes en moyenne.", es: "Cada 14 minutos de media." } },
       { num: "11", icon: "compass", question: { fr: "Heures passées à expliquer où se trouve Maó sur une carte pour les invités ?", es: "¿Horas explicando dónde está Maó en un mapa a los invitados?" }, answer: { fr: "Incalculables.", es: "Incalculables." } },
-      { num: "12", icon: "utensils", question: { fr: "Temps moyen pour choisir un restaurant le vendredi soir ?", es: "¿Tiempo medio para elegir restaurante el viernes por la noche?" }, answer: { fr: "45 minutes (pour finir chez Pinote à Levallois).", es: "45 minutos (para acabar en casa de Pinote en Levallois)." } },
+      { num: "12", icon: "utensils", question: { fr: "Temps moyen pour choisir un restaurant le vendredi soir ?", es: "¿Tiempo medio para elegir restaurante el viernes por la noche?" }, answer: { fr: "45 minutes (pour finir chez Pinote à Levallois).", es: "45 minutos (para acabar en Pinote en Levallois)." } },
       { num: "13", icon: "sun", question: { fr: "Nombre de personnes qui diront \"On aurait dû rester une semaine de plus\" le dimanche matin ?", es: "¿Personas que dirán \"Tendríamos que habernos quedado una semana más\" el domingo por la mañana?" }, answer: { fr: "La salle entière", es: "Toda la sala" } },
-      { num: "14", icon: "flame", question: { fr: "Indice de tolérance aux gens qui râlent sous 32 °C ?", es: "¿Índice de tolerancia a quienes se quejan a 32 °C?" }, answer: { fr: "0,0. Pour Carla, s'il y a du soleil et de la mer, râler est une faute de goût.", es: "0,0. Para Carla, si hay sol y mar, quejarse es una falta de gusto." } }
+      { num: "14", icon: "flame", question: { fr: "Indice de tolérance aux gens qui râlent quand il fait trop chaud ?", es: "¿Índice de tolerancia a quienes se quejan del sol?" }, answer: { fr: "0,0. Pour Carla, s'il y a du soleil et de la mer, râler est une faute de goût.", es: "0,0. Para Carla, si hay sol y mar, quejarse es una falta de gusto." } }
     ];
 
     function renderStatCard() {
@@ -1179,7 +1179,7 @@
       fr: {
         nav_program: "Programme", nav_travel: "Comment venir", nav_hotels: "Hôtels", nav_rsvp: "RSVP",
         nav_registry: "Liste", nav_discover: "Minorque", nav_gallery: "Galerie", nav_lets_play: "Let's play",
-        hero_subtitle: "25 Septembre 2027 · Maó, Menorca",
+        hero_subtitle: "25 SEPTEMBRE 2027\nMAÓ, MENORCA",
         cd_days: "Jours", cd_hours: "Heures", cd_minutes: "Minutes", cd_seconds: "Secondes",
         prog_kicker: "Trois jours à Minorque", prog_title: "Le programme",
         prog_intro: "Nous avons hâte de célébrer ce week-end entourés de ceux que nous aimons, entre mer, pierre dorée et douceur méditerranéenne.",
@@ -1215,7 +1215,7 @@
         rsvp_kicker: "Réponse souhaitée avant le 1er juin 2027", rsvp_title: "Confirmez votre présence",
         rsvp_intro: "Merci de remplir ce formulaire afin de nous aider à organiser au mieux chaque moment de ce week-end.",
         rsvp_intro_sub: "Un formulaire par personne ou par couple",
-        rsvp_firstname: "Prénom(s) *", rsvp_lastname: "Nom(s) *", rsvp_address: "Adresse postale (faire-part) *", rsvp_phone: "Téléphone / WhatsApp *",
+        rsvp_firstname: "Prénom(s) *", rsvp_lastname: "Nom(s) *", rsvp_address: "Adresse postale (faire-part) *", rsvp_phone: "Téléphone / WhatsApp",
         rsvp_attending_label: "Serez-vous présent(e) au mariage le samedi 25 septembre 2027 ? *",
         rsvp_yes: "Oui, avec grande joie !", rsvp_no: "Malheureusement non",
         rsvp_events_title: "Autres temps forts du week-end :",
@@ -1244,17 +1244,17 @@
       es: {
         nav_program: "Programa", nav_travel: "Cómo llegar", nav_hotels: "Hoteles", nav_rsvp: "RSVP",
         nav_registry: "Lista", nav_discover: "Menorca", nav_gallery: "Galería", nav_lets_play: "Let's play",
-        hero_subtitle: "25 de Septiembre de 2027 · Maó, Menorca",
+        hero_subtitle: "25 DE SEPTIEMBRE DE 2027\nMAÓ, MENORCA",
         cd_days: "Días", cd_hours: "Horas", cd_minutes: "Minutos", cd_seconds: "Segundos",
         prog_kicker: "Tres días en Menorca", prog_title: "El programa",
         prog_intro: "Tenemos muchas ganas de celebrar este fin de semana rodeados de las personas que más queremos, entre el mar, la piedra de marés y la calma mediterránea.",
         prog_add_cal: "Añadir los 4 eventos a mi calendario",
         fri_day: "Viernes 24 de Septiembre", fri_title: "Copa de bienvenida", fri_time: "A partir de las 19:00",
-        fri_desc: "Para inaugurar las celebraciones junto al mar, nos encontraremos para tomar algo y picar unas tapas en un chiringuito del puerto de Maó.",
+        fri_desc: "Para inaugurar las celebraciones junto al mar, nos encontraremos para tomar algo y comer tapas en un chiringuito del puerto de Maó.",
         fri_loc: "Puerto de Maó — Lugar exacto por determinar (lo comunicaremos pronto)",
         sat_badge: "El Gran Día", sat_day: "Sábado 25 de Septiembre",
         sat_ceremony_title: "Ceremonia religiosa", sat_ceremony_time: "A las 16:00",
-        sat_ceremony_desc: "Con alegría y esperanza recibiremos el sacramento del matrimonio en la iglesia del Carme, celebrado por el padre Llorenç Sales Barber.",
+        sat_ceremony_desc: "La ceremonia se celebrará en la iglesia del Carme, con el cura Llorenç Sales Barber.",
         sat_reception_title: "Recepción & Fiesta", sat_reception_time: "A partir de las 18:00",
         sat_reception_desc: "Cóctel frente al mar al atardecer. A partir de las 20:30, cenaremos bajo las estrellas antes de bailar toda la noche.",
         open_maps: "Ver en Google Maps",
@@ -1268,7 +1268,7 @@
         car_local_label: "Compañías locales menorquinas (accesible con lanzadera desde el aeropuerto)",
         car_intl_label: "Alquiler internacional (en la terminal MAH)",
         bus_title: "Autobús y Taxis Aeropuerto",
-        bus_desc: "Sin embargo, si no deseáis alquilar coche, el aeropuerto está junto a Maó. Si os alojáis en el centro, no necesitaréis coche durante el fin de semana de la boda. Solo para el día de la boda, podéis reservar un taxi para ir a La Mola después de la iglesia. Habrá autobuses de regreso al final de la fiesta a las 4:00 de la madrugada hacia el centro de Maó:",
+        bus_desc: "Sin embargo, si no deseáis alquilar coche, el aeropuerto está cerca de Maó. Si os alojáis en el centro, no necesitaréis coche durante el fin de semana de la boda. Solo para el día de la boda, podéis reservar un taxi para ir a La Mola después de la iglesia. Habrá autobuses de regreso al final de la fiesta a las 4:00 de la madrugada hacia el centro de Maó:",
         bus_line_title: "Línea de Autobús n.º 10 — Aeropuerto ↔ Estación de Maó",
         bus_line_info: "Trayecto directo de 10-15 min · Salidas cada 30 min (de 05:55 a 23:25 en septiembre) · Billete a bordo ~2,65 €.",
         taxi_title: "Taxis oficiales (frente a la salida de llegadas)",
@@ -1280,7 +1280,7 @@
         rsvp_kicker: "Se ruega confirmación antes del 1 de junio de 2027", rsvp_title: "Confirmación de Asistencia",
         rsvp_intro: "Por favor, rellenad este formulario para ayudarnos a organizar cada detalle de este fin de semana.",
         rsvp_intro_sub: "Un formulario por persona o por pareja",
-        rsvp_firstname: "Nombre(s) *", rsvp_lastname: "Apellido(s) *", rsvp_address: "Dirección postal (invitaciones) *", rsvp_phone: "Teléfono / WhatsApp *",
+        rsvp_firstname: "Nombre(s) *", rsvp_lastname: "Apellido(s) *", rsvp_address: "Dirección postal (invitaciones) *", rsvp_phone: "Teléfono / WhatsApp",
         rsvp_attending_label: "¿Asistiréis a la boda el sábado 25 de septiembre de 2027? *",
         rsvp_yes: "¡Sí, allí estaremos con mucha ilusión!", rsvp_no: "Lamentablemente no podremos asistir",
         rsvp_events_title: "Otros momentos del fin de semana:",
@@ -1298,7 +1298,7 @@
         reg_btn: "Ir a nuestra lista Mille Mercis",
         disc_kicker: "Reserva de la Biosfera", disc_title: "Descubrir Menorca",
         disc_intro: "Nuestras calas favoritas en la costa Este, paseos imprescindibles y nuestros restaurantes recomendados cerca de Maó.",
-        disc_all: "Ver todo", disc_beaches: "Playas y Calas (Este)", disc_activities: "Actividades y Paseos", disc_restaurants: "Restaurantes y Mesas",
+        disc_all: "Ver todo", disc_beaches: "Playas y Calas", disc_activities: "Actividades y Paseos", disc_restaurants: "Restaurantes",
         pb_kicker: "Recuerdos y Complicidad", pb_title: "Galería de Carla & Julien",
         pb_intro: "Algunos instantes de nuestra historia mientras esperamos crear nuevos recuerdos juntos en Menorca.",
         stats_title: "Let's play", stats_subtitle: "Roba una carta de una en una para descubrir los secretos de nuestra pareja.",
@@ -1311,42 +1311,42 @@
     /* 2. VILLES DE DÉPART */
     const travelCities = {
       paris: {
-        name: { fr: "Paris", es: "París" }, duration: "~2h00", airlines: "Transavia, Vueling, EasyJet",
+        name: { fr: "Paris", es: "París" }, duration: { fr: "~2h00", es: "~2h00" }, airlines: "Transavia, Vueling, EasyJet",
         fr: { title: "Depuis Paris (ORY / CDG) → Minorque (MAH)", direct: "Vols directs saisonniers fréquents (en septembre, plusieurs vols par semaine) opérés par Transavia (Orly), Vueling (Orly) et EasyJet (CDG) en environ 2h00.", connecting: "Alternative toute l'année : Vol avec escale courte à Barcelone (BCN) ou Palma de Majorque (PMI) via Vueling ou Iberia (environ 3h30 à 4h15 porte à porte).", tip: "Conseil : Surveillez l'ouverture des ventes Transavia et Vueling dès l'automne 2026 pour obtenir les meilleurs tarifs." },
         es: { title: "Desde París (ORY / CDG) → Menorca (MAH)", direct: "Vuelos directos de temporada frecuentes en septiembre operados por Transavia (Orly), Vueling (Orly) y EasyJet (CDG) en unas 2h00.", connecting: "Alternativa todo el año: Vuelo con escala rápida en Barcelona (BCN) o Palma de Mallorca (PMI) con Vueling o Iberia.", tip: "Consejo: Reservad con antelación al abrirse los calendarios de otoño 2026 para conseguir las mejores tarifas." }
       },
       strasbourg: {
-        name: { fr: "Strasbourg", es: "Estrasburgo" }, duration: "~1h55 (via Bâle) / ~4h (escale)", airlines: "EasyJet (Bâle-Mulhouse), Iberia, Vueling",
+        name: { fr: "Strasbourg", es: "Estrasburgo" }, duration: { fr: "~1h55 (via Bâle) / ~4h (escale)", es: "~1h55 (via Bâle) / ~4h (escala)" }, airlines: "EasyJet (Bâle-Mulhouse), Iberia, Vueling",
         fr: { title: "Depuis Strasbourg (SXB) ou Bâle-Mulhouse (BSL) → Minorque (MAH)", direct: "Option la plus rapide (vol direct ~1h55) : Départ depuis l'EuroAirport Bâle-Mulhouse-Fribourg (à 1h15 en train TER ou voiture depuis Strasbourg) avec EasyJet qui assure des vols directs vers Maó en septembre.", connecting: "Depuis Strasbourg-Entzheim (SXB) : Vols avec escale à Barcelone ou Madrid via Volotea / Iberia.", tip: "Conseil : Le TER Strasbourg → Saint-Louis + navette EuroAirport prend environ 1h25." },
         es: { title: "Desde Estrasburgo (SXB) o Basilea-Mulhouse (BSL) → Menorca (MAH)", direct: "Opción más rápida (vuelo directo ~1h55): Salida desde EuroAirport Basilea-Mulhouse (a 1h15 en tren o coche desde Estrasburgo) con vuelos directos de EasyJet en septiembre.", connecting: "Desde Estrasburgo (SXB): Vuelos con escala en Barcelona o Madrid con Volotea / Iberia.", tip: "Consejo: El tren TER Estrasburgo → Saint-Louis + lanzadera al aeropuerto tarda solo 1h25." }
       },
       lyon: {
-        name: { fr: "Lyon", es: "Lyon" }, duration: "~1h35", airlines: "EasyJet, Volotea, Vueling",
+        name: { fr: "Lyon", es: "Lyon" }, duration: { fr: "~1h35", es: "~1h35" }, airlines: "EasyJet, Volotea, Vueling",
         fr: { title: "Depuis Lyon Saint-Exupéry (LYS) → Minorque (MAH)", direct: "Vols directs saisonniers en 1h35 opérés par EasyJet et Volotea (plusieurs liaisons par semaine en septembre).", connecting: "Alternative : Vol via Barcelone avec Vueling en environ 3h30.", tip: "Conseil : Ligne très prisée en septembre, pensez à réserver vos billets dès le printemps 2027." },
         es: { title: "Desde Lyon Saint-Exupéry (LYS) → Menorca (MAH)", direct: "Vuelos directos de temporada en 1h35 operados por EasyJet y Volotea (varias frecuencias semanales en septiembre).", connecting: "Alternativa: Vuelo vía Barcelona con Vueling en unas 3h30.", tip: "Consejo: Ruta muy demandada en septiembre, recomendamos reservar en primavera de 2027." }
       },
       bordeaux: {
-        name: { fr: "Bordeaux", es: "Burdeos" }, duration: "~1h35", airlines: "Volotea, EasyJet, Vueling",
+        name: { fr: "Bordeaux", es: "Burdeos" }, duration: { fr: "~1h35", es: "~1h35" }, airlines: "Volotea, EasyJet, Vueling",
         fr: { title: "Depuis Bordeaux-Mérignac (BOD) → Minorque (MAH)", direct: "Vols directs saisonniers en 1h35 opérés par Volotea et EasyJet durant tout le mois de septembre.", connecting: "Alternative : Correspondance rapide à Barcelone (Vueling) ou Madrid (Iberia).", tip: "Conseil : Volotea propose régulièrement des départs le jeudi/vendredi et retours le dimanche/lundi." },
         es: { title: "Desde Burdeos-Mérignac (BOD) → Menorca (MAH)", direct: "Vuelos directos de temporada en 1h35 operados por Volotea y EasyJet durante todo septiembre.", connecting: "Alternativa: Conexión rápida vía Barcelona (Vueling) o Madrid (Iberia).", tip: "Consejo: Volotea suele operar salidas jueves/viernes y regresos domingo/lunes." }
       },
       geneve: {
-        name: { fr: "Genève", es: "Ginebra" }, duration: "~1h45", airlines: "EasyJet, Swiss",
+        name: { fr: "Genève", es: "Ginebra" }, duration: { fr: "~1h45", es: "~1h45" }, airlines: "EasyJet, Swiss",
         fr: { title: "Depuis Genève Cointrin (GVA) → Minorque (MAH)", direct: "Vols directs saisonniers en 1h45 opérés par EasyJet Switzerland et Swiss (liaisons régulières en septembre).", connecting: "Alternative : Via Barcelone (Vueling / Swiss) ou Palma de Majorque.", tip: "Conseil : Très pratique et rapide, à moins de deux heures de vol de Maó." },
         es: { title: "Desde Ginebra Cointrin (GVA) → Menorca (MAH)", direct: "Vuelos directos de temporada en 1h45 operados por EasyJet Switzerland y Swiss (frecuencias regulares en septiembre).", connecting: "Alternativa: Vía Barcelona (Vueling / Swiss) o Palma de Mallorca.", tip: "Consejo: Muy cómodo y rápido, a menos de dos horas de vuelo de Maó." }
       },
       vienne: {
-        name: { fr: "Vienne", es: "Viena" }, duration: "~2h15 (direct) / ~4h (escale)", airlines: "Austrian Airlines, Ryanair, Vueling",
+        name: { fr: "Vienne", es: "Viena" }, duration: { fr: "~2h15 (direct) / ~4h (escale)", es: "~2h15 (directo) / ~4h (escala)" }, airlines: "Austrian Airlines, Ryanair, Vueling",
         fr: { title: "Depuis Vienne-Schwechat (VIE) → Minorque (MAH)", direct: "Vols directs saisonniers en environ 2h15 opérés par Austrian Airlines et Ryanair (liaisons hebdomadaires en septembre).", connecting: "Alternative : Correspondance à Barcelone (Vueling), Palma de Majorque ou Zurich/Munich (Austrian / Lufthansa).", tip: "Conseil : Les vols directs depuis Vienne sont saisonniers, pensez à réserver en avance pour le mois de septembre." },
         es: { title: "Desde Viena-Schwechat (VIE) → Menorca (MAH)", direct: "Vuelos directos de temporada en unas 2h15 operados por Austrian Airlines y Ryanair (frecuencias semanales en septiembre).", connecting: "Alternativa: Escala en Barcelona (Vueling), Palma de Mallorca o Zúrich/Múnich (Austrian / Lufthansa).", tip: "Consejo: Los vuelos directos desde Viena son estacionales, conviene reservar con antelación para septiembre." }
       },
       barcelone: {
-        name: { fr: "Barcelone", es: "Barcelona" }, duration: "~55 min (avion) / Ferry", airlines: "Vueling, Iberia, Ryanair · Baleària / Trasmed",
+        name: { fr: "Barcelone", es: "Barcelona" }, duration: { fr: "~55 min (avion) / Ferry", es: "~55 min (avión) / Ferry" }, airlines: "Vueling, Iberia, Ryanair · Baleària / Trasmed",
         fr: { title: "Depuis Barcelone (BCN) → Minorque (MAH)", direct: "En avion (~55 min) : De nombreux vols directs quotidiens toute l'année avec Vueling, Iberia et Ryanair.", connecting: "En bateau (Ferry) : Traversées depuis le port de Barcelone vers Maó ou Ciutadella avec Baleària ou Trasmed (3h30 en ferry rapide ou traversée de nuit avec voiture).", tip: "Conseil : C'est le hub idéal si vous venez d'une autre ville avec escale." },
         es: { title: "Desde Barcelona (BCN) → Menorca (MAH)", direct: "En avión (~55 min): Múltiples vuelos directos diarios todo el año con Vueling, Iberia y Ryanair.", connecting: "En barco (Ferry): Travesías desde el puerto de Barcelona a Maó o Ciutadella con Baleària o Trasmed (3h30 en fast ferry o travesía nocturna con coche).", tip: "Consejo: El punto de conexión perfecto si viajáis con escala desde otras ciudades." }
       },
       milan: {
-        name: { fr: "Milan", es: "Milán" }, duration: "~1h35", airlines: "EasyJet, Neos, Ryanair",
+        name: { fr: "Milan", es: "Milán" }, duration: { fr: "~1h35", es: "~1h35" }, airlines: "EasyJet, Neos, Ryanair",
         fr: { title: "Depuis Milan (MXP / BGY) → Minorque (MAH)", direct: "Vols directs saisonniers en 1h35 depuis Milan Malpensa (EasyJet, Neos) et Milan Bergame (Ryanair) en septembre.", connecting: "Alternative : Escale via Barcelone avec Vueling ou Ryanair.", tip: "Conseil : Plusieurs rotations par semaine fin septembre." },
         es: { title: "Desde Milán (MXP / BGY) → Menorca (MAH)", direct: "Vuelos directos de temporada en 1h35 desde Milán Malpensa (EasyJet, Neos) y Milán Bérgamo (Ryanair) en septiembre.", connecting: "Alternativa: Escala vía Barcelona con Vueling o Ryanair.", tip: "Consejo: Varias frecuencias semanales a finales de septiembre." }
       }
@@ -1354,30 +1354,30 @@
 
     /* 3. HÔTELS */
     const hotelsData = [
-      { name: "Agroturismo Biniarroca", area: "Sant Lluís (10 min de Maó)", price: "€€€€", image: "images/hotel-biniarroca.jpg", style: { fr: "Agrotourisme de charme & Jardins", es: "Agroturismo con encanto y jardines" }, desc: { fr: "Ancienne demeure du XVIIIe siècle nichée dans un parc fleuri avec deux piscines et un restaurant raffiné. Un havre de paix champêtre à quelques minutes de Maó.", es: "Antigua casa señorial del siglo XVIII rodeada de jardines exuberantes, dos piscinas y restaurante. Un remanso de paz campestre a pocos minutos de Maó." }, url: "https://www.biniarroca.com" },
-      { name: "Agroturismo Binissafullet Vell", area: "Binissafúller / Sant Lluís", price: "€€€€", image: "images/hotel-binissafullet.jpg", style: { fr: "Agrotourisme paisible & Campagne minorquine", es: "Agroturismo tranquilo y campo menorquín" }, desc: { fr: "Ancienne propriété agricole minorquine entourée de calme, de nature et de pierre sèche, à quelques minutes des criques du sud-est et de Maó.", es: "Antigua finca rural menorquina rodeada de calma, naturaleza y piedra seca, a pocos minutos de las calas del sureste y de Maó." }, url: "https://www.google.com/maps/search/?api=1&query=Agroturismo+Binissafullet+Vell+Menorca" },
-      { name: "Sant Joan de Binissaida", area: "Es Castell / Près de Maó", price: "€€€€", image: "images/hotel-sant-joan-binissaida.jpg", style: { fr: "Propriété du XVIIIe & Potager méditerranéen", es: "Finca del siglo XVIII y huerta mediterránea" }, desc: { fr: "Charmante propriété minorquine du XVIIIe siècle rénovée près de la mer et de Maó, entourée de jardins, d'oliviers et d'une cuisine de terroir issue de son potager.", es: "Encantadora finca menorquina del siglo XVIII restaurada cerca del mar y de Maó, rodeada de jardines, olivares y cocina de temporada con productos de su huerta." }, url: "https://binissaida.com/fr" },
-      { name: "Jardí de Ses Bruixes Hotel", area: "Centre de Maó", price: "€€€", image: "images/hotel-ses-bruixes.jpg", style: { fr: "Boutique-hôtel romantique", es: "Hotel boutique romántico" }, desc: { fr: "Demeure moderniste rénovée avec goût, patio arboré pour le petit-déjeuner, spa intimiste et emplacement central à deux pas de l'Església del Carme.", es: "Casa modernista restaurada con mucho gusto, patio ajardinado, spa íntimo y ubicación céntrica junto a la Església del Carme." }, url: "https://www.hotelsesbruixes.com" },
-      { name: "Can Alberti 1740 Hotel", area: "Centre de Maó", price: "€€€", image: "images/hotel-can-alberti.jpg", style: { fr: "Palais historique & Galerie d'art", es: "Palacio histórico y galería de arte" }, desc: { fr: "Ancien palais familial du XVIIIe siècle alliant patrimoine minorquin, art contemporain et terrasse panoramique sur les toits de Maó.", es: "Antiguo palacio familiar del siglo XVIII que combina patrimonio menorquín, arte contemporáneo y azotea con vistas." }, url: "https://www.hotelcanalberti.com" },
-      { name: "Artiem Capri", area: "Centre de Maó", price: "€€", image: "images/hotel-artiem-capri.jpg", style: { fr: "Contemporain & Spa sur le toit", es: "Contemporáneo y Spa en la azotea" }, desc: { fr: "Hôtel moderne et confortable à 5 minutes à pied du port et de l'église. Piscine et spa panoramique au dernier étage.", es: "Hotel moderno y cómodo a 5 minutos a pie del puerto y de la iglesia. Piscina y spa panorámico en la última planta." }, url: "https://www.artiemhotels.com/fr/capri-mahon/" },
-      { name: "Amagatay Menorca", area: "Alaior (entre Maó et la côte Sud)", price: "€€€€", image: "images/hotel-amagatay.jpg", style: { fr: "Oliviers & Gastronomie", es: "Olivares y gastronomía" }, desc: { fr: "Ancienne finca du XIXe siècle entourée d'oliviers et de pierre minorquine, alliant calme absolu, piscine, spa et tables méditerranéennes.", es: "Antigua finca del siglo XIX rodeada de olivares y piedra menorquina, que combina calma absoluta, piscina, spa y propuestas gastronómicas mediterráneas." }, url: "https://annuahotels.com/fr/hotels-boutique-minorque/amagatay" },
-      { name: "Hostal Jume & Appartements", area: "Maó / Es Castell", price: "€", image: "images/hotel-hostal-jume.jpg", style: { fr: "Simple, central & économique", es: "Sencillo, céntrico y económico" }, desc: { fr: "Chambres propres et accueillantes en plein cœur de Maó (Hostal Jume) ou petits appartements à partager près du port d'Es Castell.", es: "Habitaciones limpias y acogedoras en pleno centro de Maó (Hostal Jume) o apartamentos para compartir junto al puerto de Es Castell." }, url: "https://www.hostaljume.com" }
+      { name: "Agroturismo Biniarroca", area: { fr: "Sant Lluís (10 min de Maó)", es: "Sant Lluís (10 min de Maó)" }, price: "€€€€", image: "images/hotel-biniarroca.jpg", style: { fr: "Agrotourisme de charme & Jardins", es: "Agroturismo con encanto y jardines" }, desc: { fr: "Ancienne demeure du XVIIIe siècle nichée dans un parc fleuri avec deux piscines et un restaurant raffiné. Un havre de paix champêtre à quelques minutes de Maó.", es: "Antigua casa señorial del siglo XVIII rodeada de jardines exuberantes, dos piscinas y restaurante. Un remanso de paz campestre a pocos minutos de Maó." }, url: "https://www.biniarroca.com" },
+      { name: "Agroturismo Binissafullet Vell", area: { fr: "Binissafúller / Sant Lluís", es: "Binissafúller / Sant Lluís (entre Maó y la costa Sur)" }, price: "€€€€", image: "images/hotel-binissafullet.jpg", style: { fr: "Agrotourisme paisible & Campagne minorquine", es: "Agroturismo tranquilo y campo menorquín" }, desc: { fr: "Ancienne propriété agricole minorquine entourée de calme, de nature et de pierre sèche, à quelques minutes des criques du sud-est et de Maó.", es: "Antigua finca rural menorquina rodeada de calma, naturaleza y piedra seca, a pocos minutos de las calas del sureste y de Maó." }, url: "https://www.google.com/maps/search/?api=1&query=Agroturismo+Binissafullet+Vell+Menorca" },
+      { name: "Sant Joan de Binissaida", area: { fr: "Es Castell", es: "Es Castell" }, price: "€€€€", image: "images/hotel-sant-joan-binissaida.jpg", style: { fr: "Propriété du XVIIIe & Potager méditerranéen", es: "Finca del siglo XVIII y huerta mediterránea" }, desc: { fr: "Charmante propriété minorquine du XVIIIe siècle rénovée près de la mer et de Maó, entourée de jardins, d'oliviers et d'une cuisine de terroir issue de son potager.", es: "Encantadora finca menorquina del siglo XVIII restaurada cerca del mar y de Maó, rodeada de jardines, olivares y cocina de temporada con productos de su huerta." }, url: "https://binissaida.com/fr" },
+      { name: "Jardí de Ses Bruixes Hotel", area: { fr: "Maó", es: "Maó" }, price: "€€€", image: "images/hotel-ses-bruixes.jpg", style: { fr: "Boutique-hôtel romantique", es: "Hotel boutique romántico" }, desc: { fr: "Demeure moderniste rénovée avec goût, patio arboré pour le petit-déjeuner, spa intimiste et emplacement central à deux pas de l'Església del Carme.", es: "Casa modernista restaurada con mucho gusto, patio ajardinado, spa íntimo y ubicación céntrica junto a la Església del Carme." }, url: "https://www.hotelsesbruixes.com" },
+      { name: "Can Alberti 1740 Hotel", area: { fr: "Maó", es: "Maó" }, price: "€€€", image: "images/hotel-can-alberti.jpg", style: { fr: "Palais historique & Galerie d'art", es: "Palacio histórico y galería de arte" }, desc: { fr: "Ancien palais familial du XVIIIe siècle alliant patrimoine minorquin, art contemporain et terrasse panoramique sur les toits de Maó.", es: "Antiguo palacio familiar del siglo XVIII que combina patrimonio menorquín, arte contemporáneo y azotea con vistas." }, url: "https://www.hotelcanalberti.com" },
+      { name: "Artiem Capri", area: { fr: "Maó", es: "Maó" }, price: "€€", image: "images/hotel-artiem-capri.jpg", style: { fr: "Contemporain & Spa sur le toit", es: "Contemporáneo y Spa en la azotea" }, desc: { fr: "Hôtel moderne et confortable à 5 minutes à pied du port et de l'église. Piscine et spa panoramique au dernier étage.", es: "Hotel moderno y cómodo a 5 minutos a pie del puerto y de la iglesia. Piscina y spa panorámico en la última planta." }, url: "https://www.artiemhotels.com/fr/capri-mahon/" },
+      { name: "Amagatay Menorca", area: { fr: "Alaior", es: "Alaior" }, price: "€€€€", image: "images/hotel-amagatay.jpg", style: { fr: "Oliviers & Gastronomie", es: "Olivares y gastronomía" }, desc: { fr: "Ancienne finca du XIXe siècle entourée d'oliviers et de pierre minorquine, alliant calme absolu, piscine, spa et tables méditerranéennes.", es: "Antigua finca del siglo XIX rodeada de olivares y piedra menorquina, que combina calma absoluta, piscina, spa y propuestas gastronómicas mediterráneas." }, url: "https://annuahotels.com/fr/hotels-boutique-minorque/amagatay" },
+      { name: "Hostal Jume & Apartamentos", area: { fr: "Maó / Es Castell", es: "Maó / Es Castell" }, price: "€", image: "images/hotel-hostal-jume.jpg", style: { fr: "Simple, central & économique", es: "Sencillo, céntrico y económico" }, desc: { fr: "Chambres propres et accueillantes en plein cœur de Maó (Hostal Jume) ou petits appartements à partager près du port d'Es Castell.", es: "Habitaciones limpias y acogedoras en pleno centro de Maó (Hostal Jume) o apartamentos para compartir junto al puerto de Es Castell." }, url: "https://www.hostaljume.com" }
     ];
 
     /* 4. DÉCOUVRIR MINORQUE */
     const placesData = [
-      { cat: "restaurant", name: "Anna y Pepe", area: "Centre de Maó", price: "€€", image: "images/resto-anna-y-pepe.jpg", desc: { fr: "Une adresse chaleureuse à Maó pour profiter d'une cuisine savoureuse et conviviale lors de votre séjour.", es: "Una opción acogedora en Maó para disfrutar de una cocina sabrosa y cercana durante vuestra estancia." }, url: "https://www.google.com/maps/search/?api=1&query=Anna+y+Pepe+Mao+Menorca" },
-      { cat: "restaurant", name: "Ana Luisa", area: "Es Castell", price: "€€", image: "images/resto-anna-luisa.jpg", desc: { fr: "Restaurant familial et authentique à Es Castell à découvrir à quelques minutes du port et de Maó.", es: "Estupenda mesa en Es Castell para descubrir a pocos minutos del puerto y de Maó." }, url: "https://www.google.com/maps/search/?api=1&query=Anna+Luisa+Es+Castell+Menorca" },
-      { cat: "restaurant", name: "Bodegas Binifadet", area: "Sant Lluís (10 min de Maó)", price: "€€€", image: "images/resto-binifadet.jpg", desc: { fr: "Domaine viticole emblématique de Minorque. Dégustation de leurs cuvées et déjeuner ou dîner raffiné sous une tonnelle au milieu des vignes.", es: "Bodega emblemática de Menorca. Cata de sus vinos y comida o cena bajo una pérgola rodeada de viñedos." }, url: "https://www.binifadet.com" },
-      { cat: "restaurant", name: "Nàutic Binissafúller", area: "Binissafúller / Sant Lluís", price: "€€", image: "images/resto-nautic-binissafuller.jpg", desc: { fr: "Adresse conviviale en bord de mer à Binissafúller pour savourer poissons, riz et cuisine méditerranéenne face à la mer.", es: "Lugar acogedor junto al mar en Binissafúller para disfrutar de pescados, arroces y cocina mediterránea frente el mar." }, url: "https://maps.app.goo.gl/D4xVnG5YPoE8Vyjv7" },
-      { cat: "restaurant", name: "Mercat des Peix & Bar Imperi", area: "Centre de Maó", price: "€", image: "images/resto-mercat-peix.jpg", desc: { fr: "L'ambiance authentique de Maó : tapas à l'ardoise au marché aux poissons le midi ou vermouth et pinchos sur la place chez Imperi.", es: "El ambiente más auténtico de Maó: tapas recién hechas en el mercado de pescado o vermut en el mítico Bar Imperi." }, url: "https://www.google.com/maps/search/?api=1&query=Mercat+des+Peix+Mao+Menorca" },
-      { cat: "restaurant", name: "Le Mariona", area: "Centre de Maó", price: "€€", image: "images/resto-le-mariona.jpg", desc: { fr: "Une belle table à découvrir pour savourer une cuisine gourmande et conviviale lors de votre séjour à Minorque.", es: "Una estupenda opción para disfrutar de una cocina sabrosa y cuidada durante vuestra estancia en Menorca." }, url: "https://www.google.com/maps/search/?api=1&query=Le+Mariona+Menorca" },
-      { cat: "beach", name: "Cala Mesquida", area: "Côte Nord-Est (15 min de Maó)", price: "", image: "images/plage-cala-mesquida.jpg", desc: { fr: "Grande crique sauvage de sable fin bordée de dunes et dominée par une ancienne tour de guet, très appréciée des Minorquins.", es: "Gran cala virgen de arena fina rodeada de dunas y vigilada por una antigua torre de defensa." }, url: "https://www.google.com/maps/search/?api=1&query=Cala+Mesquida+Mao+Menorca" },
-      { cat: "beach", name: "La Casserole (L'Olla)", area: "Binibèquer / Côte Sud-Est", price: "", image: "images/plage-la-casserole.jpg", desc: { fr: "Site de baignade naturel emblématique à la forme ronde caractéristique, parfait pour une pause rafraîchissante dans une eau limpide.", es: "Lugar de baño natural muy característico por su forma redondeada, ideal para un chapuzón en aguas cristalinas." }, url: "https://maps.app.goo.gl/tydVC6cRVteyLHDF6" },
-      { cat: "beach", name: "Cala Rafalet & Binibeca Vell", area: "Côte Sud-Est (15 min de Maó)", price: "", image: "images/plage-cala-rafalet.jpg", desc: { fr: "Crique étroite encaissée dans les falaises ombragées de pins, suivie d'une balade dans les ruelles blanches du village de pêcheurs de Binibeca.", es: "Cala estrecha entre acantilados y pinos, seguida de un paseo por las callejuelas blancas del pueblo de pescadores de Binibeca." }, url: "https://www.google.com/maps/search/?api=1&query=Binibeca+Vell+Menorca" },
-      { cat: "activity", name: "Menorca Mar Charter", area: "Maó", price: "", image: "images/activite-menorca-mar-charter.jpg", desc: { fr: "Location de bateau : une entreprise de confiance et familiale pour explorer les eaux de Minorque en toute sérénité.", es: "Alquiler de barcos: una empresa familiar y de confianza para descubrir las aguas de Menorca con total tranquilidad." }, url: "https://www.google.com/maps/search/?api=1&query=Menorca+Mar+Charter" },
-      { cat: "activity", name: "Camí de Cavalls", area: "Côte Est", price: "", image: "images/balade-cami-de-cavalls.jpg", desc: { fr: "L'un des plus beaux tronçons du sentier côtier historique de Minorque, entre lagunes protégées, pinèdes et criques désertes.", es: "Uno de los tramos más bonitos del sendero histórico de Menorca, entre lagunas protegidas, pinares y calas vírgenes." }, url: "https://www.google.com/maps/search/?api=1&query=Es+Grau+Menorca" },
-      { cat: "activity", name: "Distillerie Gin Xoriguer", area: "Port de Maó", price: "", image: "images/balade-gin-xoriguer.jpg", desc: { fr: "Flânerie le long du deuxième plus grand port naturel du monde, dégustation de Pomada (gin local & citron) et promenade en bateau.", es: "Paseo por el segundo puerto natural más grande del mundo, cata de Pomada en la destilería Xoriguer y paseo en barco." }, url: "https://www.xoriguer.es" }
+      { cat: "restaurant", name: { fr: "Anna y Pepe", es: "Anna y Pepe" }, area: { fr: "Maó", es: "Maó" }, price: "€€", image: "images/resto-anna-y-pepe.jpg", desc: { fr: "Une adresse chaleureuse à Maó pour profiter d'une cuisine savoureuse et conviviale lors de votre séjour.", es: "Una opción acogedora en Maó para disfrutar de una cocina sabrosa y cercana durante vuestra estancia." }, url: "https://www.google.com/maps/search/?api=1&query=Anna+y+Pepe+Mao+Menorca" },
+      { cat: "restaurant", name: { fr: "Ana Luisa", es: "Ana Luisa" }, area: { fr: "Es Castell", es: "Es Castell" }, price: "€€", image: "images/resto-anna-luisa.jpg", desc: { fr: "Restaurant familial et authentique à Es Castell à découvrir à quelques minutes du port et de Maó.", es: "Estupendo restaurante en Es Castell para descubrir a pocos minutos del puerto y de Maó." }, url: "https://www.google.com/maps/search/?api=1&query=Anna+Luisa+Es+Castell+Menorca" },
+      { cat: "restaurant", name: { fr: "Bodegas Binifadet", es: "Bodegas Binifadet" }, area: { fr: "Sant Lluís (10 min de Maó)", es: "Sant Lluís (10 min de Maó, entre Maó y la costa Sur)" }, price: "€€€", image: "images/resto-binifadet.jpg", desc: { fr: "Domaine viticole emblématique de Minorque. Dégustation de leurs cuvées et déjeuner ou dîner raffiné sous une tonnelle au milieu des vignes.", es: "Bodega emblemática de Menorca. Cata de sus vinos y comida o cena bajo una pérgola rodeada de viñedos." }, url: "https://www.binifadet.com" },
+      { cat: "restaurant", name: { fr: "Nàutic Binissafúller", es: "Nàutic Binissafúller" }, area: { fr: "Binissafúller / Sant Lluís", es: "Binissafúller / Sant Lluís (entre Maó y la costa Sur)" }, price: "€€", image: "images/resto-nautic-binissafuller.jpg", desc: { fr: "Adresse conviviale en bord de mer à Binissafúller pour savourer poissons, riz et cuisine méditerranéenne face à la mer.", es: "Lugar acogedor junto al mar en Binissafúller para disfrutar de pescados, arroces y cocina mediterránea frente el mar." }, url: "https://maps.app.goo.gl/D4xVnG5YPoE8Vyjv7" },
+      { cat: "restaurant", name: { fr: "Mercat des Peix & Bar Imperi", es: "Mercat des Peix & Bar Imperi" }, area: { fr: "Maó", es: "Maó" }, price: "€", image: "images/resto-mercat-peix.jpg", desc: { fr: "L'ambiance authentique de Maó : tapas à l'ardoise au marché aux poissons le midi ou vermouth et pinchos sur la place chez Imperi.", es: "El ambiente más auténtico de Maó: tapas recién hechas en el mercado de pescado o vermut en el mítico Bar Imperi." }, url: "https://www.google.com/maps/search/?api=1&query=Mercat+des+Peix+Mao+Menorca" },
+      { cat: "restaurant", name: { fr: "La Mariona", es: "La Mariona" }, area: { fr: "Maó", es: "Maó" }, price: "€€", image: "images/resto-le-mariona.jpg", desc: { fr: "Une belle table à découvrir pour savourer une cuisine gourmande et conviviale lors de votre séjour à Minorque.", es: "Una estupenda opción para disfrutar de una cocina sabrosa y cuidada durante vuestra estancia en Menorca." }, url: "https://www.google.com/maps/search/?api=1&query=Le+Mariona+Menorca" },
+      { cat: "beach", name: { fr: "Cala Mesquida", es: "Cala Mesquida" }, area: { fr: "Côte Nord-Est (15 min de Maó)", es: "Noroeste" }, price: "", image: "images/plage-cala-mesquida.jpg", desc: { fr: "Grande crique sauvage de sable fin bordée de dunes et dominée par une ancienne tour de guet, très appréciée des Minorquins.", es: "Gran cala virgen de arena fina rodeada de dunas y vigilada por una antigua torre de defensa." }, url: "https://www.google.com/maps/search/?api=1&query=Cala+Mesquida+Mao+Menorca" },
+      { cat: "beach", name: { fr: "La Casserole (L'Olla)", es: "L’Olla" }, area: { fr: "Binibèquer / Côte Sud-Est", es: "Binibèquer / Sureste" }, price: "", image: "images/plage-la-casserole.jpg", desc: { fr: "Site de baignade naturel emblématique à la forme ronde caractéristique, parfait pour une pause rafraîchissante dans une eau limpide.", es: "Lugar de baño natural muy característico por su forma redondeada, ideal para un chapuzón en aguas cristalinas." }, url: "https://maps.app.goo.gl/tydVC6cRVteyLHDF6" },
+      { cat: "beach", name: { fr: "Cala Rafalet & Binibeca Vell", es: "Cala Rafalet & Binibeca Vell" }, area: { fr: "Côte Sud-Est (15 min de Maó)", es: "Sureste" }, price: "", image: "images/plage-cala-rafalet.jpg", desc: { fr: "Crique étroite encaissée dans les falaises ombragées de pins, suivie d'une balade dans les ruelles blanches du village de pêcheurs de Binibeca.", es: "Cala estrecha entre acantilados y pinos, seguida de un paseo por las callejuelas blancas del pueblo de pescadores de Binibeca." }, url: "https://www.google.com/maps/search/?api=1&query=Binibeca+Vell+Menorca" },
+      { cat: "activity", name: { fr: "Menorca Mar Charter", es: "Menorca Mar Charter" }, area: { fr: "Maó", es: "Maó" }, price: "", image: "images/activite-menorca-mar-charter.jpg", desc: { fr: "Location de bateau : une entreprise de confiance et familiale pour explorer les eaux de Minorque en toute sérénité.", es: "Alquiler de barcos: una empresa familiar y de confianza para descubrir las aguas de Menorca con total tranquilidad." }, url: "https://www.google.com/maps/search/?api=1&query=Menorca+Mar+Charter" },
+      { cat: "activity", name: { fr: "Camí de Cavalls", es: "Camí de Cavalls" }, area: { fr: "Côte Est", es: "Este" }, price: "", image: "images/balade-cami-de-cavalls.jpg", desc: { fr: "L'un des plus beaux tronçons du sentier côtier historique de Minorque, entre lagunes protégées, pinèdes et criques désertes. Une plage à découvrir: Cala Pregonda", es: "Uno de los tramos más bonitos del sendero histórico de Menorca, entre lagunas protegidas, pinares y calas vírgenes. La Cala Pregonda, preciosa en el camino" }, url: "https://www.google.com/maps/search/?api=1&query=Es+Grau+Menorca" },
+      { cat: "activity", name: { fr: "Distillerie Gin Xoriguer", es: "Destilería Gin Xoriguer" }, area: { fr: "Port de Maó", es: "Puerto de Maó" }, price: "", image: "images/balade-gin-xoriguer.jpg", desc: { fr: "Flânerie le long du deuxième plus grand port naturel du monde, dégustation de Pomada (gin local & citron) et promenade en bateau.", es: "Paseo por el segundo puerto natural más grande del mundo, cata de Pomada en la destilería Xoriguer y paseo en barco." }, url: "https://www.xoriguer.es" }
     ];
 
     /* 5. FONCTIONS DE RENDU ET D'INTERACTION */
@@ -1404,7 +1404,9 @@
 
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
-        if (i18n[lang]?.[key]) el.textContent = i18n[lang][key];
+        if (i18n[lang]?.[key]) {
+          el.innerHTML = i18n[lang][key].replace(/\n/g, '<br />');
+        }
       });
 
       updateWeatherTooltip();
@@ -1433,11 +1435,12 @@
     function renderCityDetail() {
       const city = travelCities[selectedCity];
       const info = city[currentLang];
+      const durationText = typeof city.duration === 'string' ? city.duration : city.duration[currentLang];
       document.getElementById('city-detail-card').innerHTML = `
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-5 border-b border-burgundy/15">
           <h3 class="font-serif text-2xl sm:text-3xl text-burgundy font-semibold">${info.title}</h3>
           <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sage-light text-sage-dark font-sans text-xs font-medium self-start sm:self-auto">
-            <i data-lucide="plane" class="w-3.5 h-3.5"></i> ${city.duration}
+            <i data-lucide="plane" class="w-3.5 h-3.5"></i> ${durationText}
           </span>
         </div>
         <div class="space-y-4 font-serif text-lg text-stone-800 leading-relaxed">
@@ -1464,7 +1467,9 @@
 
     function renderHotels() {
       const filtered = currentHotelFilter === 'all' ? hotelsData : hotelsData.filter(h => h.price === currentHotelFilter);
-      document.getElementById('hotels-grid').innerHTML = filtered.map(h => `
+      document.getElementById('hotels-grid').innerHTML = filtered.map(h => {
+        const areaText = typeof h.area === 'string' ? h.area : h.area[currentLang];
+        return `
         <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-6 shadow-sm grid grid-rows-[auto_auto_1fr_auto] hover:border-burgundy/45 transition-all">
           <div class="pb-4 flex flex-col justify-between">
             <div>
@@ -1476,7 +1481,7 @@
             </div>
             <p class="font-sans text-xs text-stone-500 mt-2 flex items-center gap-1">
               <i data-lucide="map-pin" class="w-3 h-3 text-burgundy shrink-0"></i>
-              <span>${h.area}</span>
+              <span>${areaText}</span>
             </p>
           </div>
           <div class="mb-4 aspect-[16/10] w-full rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60 mx-auto">
@@ -1490,7 +1495,8 @@
             </a>
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
     function filterPlaces(cat) {
@@ -1512,7 +1518,10 @@
         restaurant: { fr: "Restaurant", es: "Restaurante" }
       };
 
-      document.getElementById('places-grid').innerHTML = filtered.map(p => `
+      document.getElementById('places-grid').innerHTML = filtered.map(p => {
+        const placeName = typeof p.name === 'string' ? p.name : p.name[currentLang];
+        const areaText = typeof p.area === 'string' ? p.area : p.area[currentLang];
+        return `
         <div class="bg-cream-50 border border-burgundy/20 rounded-2xl p-6 shadow-sm grid grid-rows-[auto_auto_1fr_auto] hover:border-burgundy/45 transition-all">
           <div class="pb-4 flex flex-col justify-between">
             <div>
@@ -1520,12 +1529,12 @@
                 <span class="px-2.5 py-0.5 rounded-full bg-sage-light text-sage-dark font-sans text-[10px] uppercase tracking-widest font-medium">${catLabels[p.cat][currentLang]}</span>
                 ${p.price ? `<span class="font-sans text-xs font-semibold text-burgundy">${p.price}</span>` : ''}
               </div>
-              <h3 class="font-serif text-2xl text-burgundy font-semibold leading-tight">${p.name}</h3>
+              <h3 class="font-serif text-2xl text-burgundy font-semibold leading-tight">${placeName}</h3>
             </div>
-            <p class="font-sans text-xs text-stone-500 mt-2">${p.area}</p>
+            <p class="font-sans text-xs text-stone-500 mt-2">${areaText}</p>
           </div>
           <div class="mb-4 aspect-[16/10] w-full rounded-xl overflow-hidden border border-burgundy/15 bg-cream-200/60 mx-auto">
-            <img src="${p.image}" data-fallback-label="${p.name}" loading="lazy" onerror="applyImageFallback(this)" alt="${p.name}" class="w-full h-full object-cover object-center" />
+            <img src="${p.image}" data-fallback-label="${placeName}" loading="lazy" onerror="applyImageFallback(this)" alt="${placeName}" class="w-full h-full object-cover object-center" />
           </div>
           <p class="font-serif text-base sm:text-lg text-stone-700 leading-relaxed mb-5">${p.desc[currentLang]}</p>
           <div class="pt-3 border-t border-burgundy/10">
@@ -1535,7 +1544,8 @@
             </a>
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
     async function handleRsvpSubmit(e) {
